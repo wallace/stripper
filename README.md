@@ -50,8 +50,9 @@ instead, open `LinkStripper.xcodeproj` in Xcode.
 open "/Applications/Link Stripper.app"
 ```
 
-Link Stripper runs in the menu bar (banana icon) with no Dock icon. The banana flashes in
-colour each time a link is cleaned. The menu has these items:
+Link Stripper runs in the menu bar (banana icon) with no Dock icon. On first launch a
+welcome window explains where to find it and offers the Launch at Login and notification
+settings. The banana flashes in colour each time a link is cleaned. The menu has these items:
 
 | Item | What it does |
 | --- | --- |
@@ -60,6 +61,9 @@ colour each time a link is cleaned. The menu has these items:
 | Launch at Login | Start Link Stripper automatically when you log in |
 | Copy Last Original Link | Put the last original, uncleaned link back on the clipboard (useful if a cleaned link breaks) |
 | Stop Clipboard Prompts… | Shown when macOS is set to ask before Link Stripper reads copied links; explains how to allow it |
+| About Link Stripper | Version, privacy policy and support links |
+| Privacy Policy | Open the privacy policy |
+| Get Support… | Open the issue tracker |
 | Quit Link Stripper | Quit the app |
 
 ### Clipboard permission

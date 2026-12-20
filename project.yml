@@ -28,6 +28,8 @@ targets:
     sources:
       - Sources/Stripper
       - Resources/Assets.xcassets
+      - path: App/PrivacyInfo.xcprivacy
+        buildPhase: resources
     dependencies:
       - target: StripperCore
     info:
@@ -56,10 +58,22 @@ targets:
         COMBINE_HIDPI_IMAGES: YES
         # Images are loaded by name; skip generated asset symbols.
         ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+  StripperCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests/StripperCoreTests]
+    dependencies:
+      - target: StripperCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.silkyapps.linkstripper.tests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   LinkStripper:
     build:
       targets:
         LinkStripper: all
+    test:
+      targets: [StripperCoreTests]
     archive:
       config: Release

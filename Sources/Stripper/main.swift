@@ -1,5 +1,6 @@
 import AppKit
 import ServiceManagement
+import SwiftUI
 import StripperCore
 
 @MainActor
@@ -7,6 +8,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private enum Keys {
         static let enabled = "enabled"
         static let notifications = "notificationsEnabled"
+        static let welcomeShown = "welcomeShown"
     }
 
     private let defaults = UserDefaults.standard
@@ -18,6 +20,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var icon: NSImage?
     private var flashIcon: NSImage?
     private var flashEnd: DispatchWorkItem?
+    private let welcomeModel = WelcomeModel()
+    private var welcomeWindow: NSWindow?
+
+    private static let privacyURL = URL(string: "https://github.com/wallace/stripper/blob/main/PRIVACY.md")!
+    private static let supportURL = URL(string: "https://github.com/wallace/stripper/issues")!
 
     private let enabledItem = NSMenuItem(title: "Clean Copied Links", action: #selector(toggleEnabled), keyEquivalent: "")
     private let notifyItem = NSMenuItem(title: "Show Notifications", action: #selector(toggleNotifications), keyEquivalent: "")
@@ -44,6 +51,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         monitor.onClean = { [weak self] result in self?.handle(result) }
         monitor.start()
         refreshMenu()
+
+        if !defaults.bool(forKey: Keys.welcomeShown) {
+            showWelcome()
+        }
     }
 
     private func buildMenu() {
@@ -59,6 +70,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(enabledItem)
         menu.addItem(notifyItem)
         menu.addItem(loginItem)
+        menu.addItem(.separator())
+        for (title, action) in [
+            ("About Link Stripper", #selector(showAbout)),
+            ("Privacy Policy", #selector(openPrivacyPolicy)),
+            ("Get Support…", #selector(openSupport)),
+        ] {
+            let item = NSMenuItem(title: title, action: action, keyEquivalent: "")
+            item.target = self
+            menu.addItem(item)
+        }
         menu.addItem(.separator())
         menu.addItem(NSMenuItem(title: "Quit Link Stripper", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
         menu.delegate = self
@@ -85,6 +106,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 accessItem.isHidden = true
             }
         }
+        welcomeModel.launchAtLogin = loginItem.state == .on
+        welcomeModel.notifications = notifyItem.state == .on
+        welcomeModel.clipboardNeedsAttention = clipboardNeedsAttention
         if let lastResult {
             lastItem.isHidden = false
             lastItem.title = "Copy Last Original Link"
@@ -119,7 +143,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     @objc private func toggleNotifications() {
-        if defaults.bool(forKey: Keys.notifications) {
+        setNotifications(!defaults.bool(forKey: Keys.notifications))
+    }
+
+    private func setNotifications(_ on: Bool) {
+        guard on else {
             defaults.set(false, forKey: Keys.notifications)
             refreshMenu()
             return
@@ -133,11 +161,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     @objc private func toggleLaunchAtLogin() {
+        setLaunchAtLogin(SMAppService.mainApp.status != .enabled)
+    }
+
+    private func setLaunchAtLogin(_ on: Bool) {
         do {
-            if SMAppService.mainApp.status == .enabled {
-                try SMAppService.mainApp.unregister()
-            } else {
+            if on {
                 try SMAppService.mainApp.register()
+            } else {
+                try SMAppService.mainApp.unregister()
             }
         } catch {
             NSAlert(error: error).runModal()
@@ -172,11 +204,71 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         alert.addButton(withTitle: "Open System Settings")
         alert.addButton(withTitle: "Cancel")
         NSApp.activate()
-        if alert.runModal() == .alertFirstButtonReturn,
-           let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Pasteboard") {
+        if alert.runModal() == .alertFirstButtonReturn {
+            openClipboardSettings()
+        }
+    }
+
+    private func openClipboardSettings() {
+        if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Pasteboard") {
             NSWorkspace.shared.open(url)
         }
     }
+
+    /// On macOS 15.4 and later, true unless the user has set Link Stripper to
+    /// always allow reading copied content from other apps.
+    private var clipboardNeedsAttention: Bool {
+        if #available(macOS 15.4, *) {
+            return NSPasteboard.general.accessBehavior != .alwaysAllow
+        }
+        return false
+    }
+
+    private func showWelcome() {
+        if welcomeWindow == nil {
+            let view = WelcomeView(
+                model: welcomeModel,
+                menuBarIcon: icon,
+                setLaunchAtLogin: { [weak self] in self?.setLaunchAtLogin($0) },
+                setNotifications: { [weak self] in self?.setNotifications($0) },
+                openClipboardSettings: { [weak self] in self?.openClipboardSettings() },
+                done: { [weak self] in self?.welcomeWindow?.close() }
+            )
+            let window = NSWindow(contentViewController: NSHostingController(rootView: view))
+            window.title = "Welcome to Link Stripper"
+            window.styleMask = [.titled, .closable]
+            window.isReleasedWhenClosed = false
+            window.center()
+            welcomeWindow = window
+        }
+        defaults.set(true, forKey: Keys.welcomeShown)
+        refreshMenu()
+        NSApp.activate()
+        welcomeWindow?.makeKeyAndOrderFront(nil)
+    }
+
+    @objc private func showAbout() {
+        let credits = NSMutableAttributedString(
+            string: "Removes tracking parameters from links you copy.\n\n",
+            attributes: [.font: NSFont.systemFont(ofSize: NSFont.smallSystemFontSize)])
+        for (title, url) in [("Privacy Policy", Self.privacyURL), ("Support", Self.supportURL)] {
+            if credits.length > 0, title == "Support" {
+                credits.append(NSAttributedString(string: "  ·  "))
+            }
+            credits.append(NSAttributedString(string: title, attributes: [
+                .link: url, .font: NSFont.systemFont(ofSize: NSFont.smallSystemFontSize),
+            ]))
+        }
+        let centered = NSMutableParagraphStyle()
+        centered.alignment = .center
+        credits.addAttribute(.paragraphStyle, value: centered, range: NSRange(location: 0, length: credits.length))
+        NSApp.activate()
+        NSApp.orderFrontStandardAboutPanel(options: [.credits: credits])
+    }
+
+    @objc private func openPrivacyPolicy() { NSWorkspace.shared.open(Self.privacyURL) }
+
+    @objc private func openSupport() { NSWorkspace.shared.open(Self.supportURL) }
 
     private func showNotificationsDeniedAlert() {
         let alert = NSAlert()

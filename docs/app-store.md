@@ -89,7 +89,8 @@ utm,tracking,privacy,url,clean,clipboard,fbclid,gclid,share,menu bar,links,strip
 
 **Review notes**
 
-> Link Stripper is a menu bar app (no Dock icon). Look for the banana icon in the menu bar.
+> Link Stripper is a menu bar app (no Dock icon). On first launch a welcome window explains
+> this; afterwards, look for the banana icon in the menu bar.
 >
 > To test: copy this link in any app, then paste it anywhere.
 > https://example.com/?id=1&utm_source=review&fbclid=test
