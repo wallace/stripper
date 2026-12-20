@@ -25,6 +25,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private static let privacyURL = URL(string: "https://silkyapps.com/link-stripper/privacy/")!
     private static let supportURL = URL(string: "https://silkyapps.com/link-stripper/support/")!
+    #if DIRECT_DISTRIBUTION
+    // Direct (Homebrew) builds only: App Store builds must take tips through
+    // In-App Purchase (App Review Guideline 3.1.1), so they never show this link.
+    private static let tipURL = URL(string: "https://ko-fi.com/silkyapps")!
+    #endif
 
     private let enabledItem = NSMenuItem(title: "Clean Copied Links", action: #selector(toggleEnabled), keyEquivalent: "")
     private let notifyItem = NSMenuItem(title: "Show Notifications", action: #selector(toggleNotifications), keyEquivalent: "")
@@ -71,11 +76,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(notifyItem)
         menu.addItem(loginItem)
         menu.addItem(.separator())
-        for (title, action) in [
+        var items: [(String, Selector)] = [
             ("About Link Stripper", #selector(showAbout)),
             ("Privacy Policy", #selector(openPrivacyPolicy)),
             ("Get Support…", #selector(openSupport)),
-        ] {
+        ]
+        #if DIRECT_DISTRIBUTION
+        items.append(("Leave a Tip…", #selector(openTipPage)))
+        #endif
+        for (title, action) in items {
             let item = NSMenuItem(title: title, action: action, keyEquivalent: "")
             item.target = self
             menu.addItem(item)
@@ -251,8 +260,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let credits = NSMutableAttributedString(
             string: "Removes tracking parameters from links you copy.\n\n",
             attributes: [.font: NSFont.systemFont(ofSize: NSFont.smallSystemFontSize)])
-        for (title, url) in [("Privacy Policy", Self.privacyURL), ("Support", Self.supportURL)] {
-            if credits.length > 0, title == "Support" {
+        var links = [("Privacy Policy", Self.privacyURL), ("Support", Self.supportURL)]
+        #if DIRECT_DISTRIBUTION
+        links.append(("Leave a Tip", Self.tipURL))
+        #endif
+        for (index, (title, url)) in links.enumerated() {
+            if index > 0 {
                 credits.append(NSAttributedString(string: "  ·  "))
             }
             credits.append(NSAttributedString(string: title, attributes: [
@@ -269,6 +282,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     @objc private func openPrivacyPolicy() { NSWorkspace.shared.open(Self.privacyURL) }
 
     @objc private func openSupport() { NSWorkspace.shared.open(Self.supportURL) }
+
+    #if DIRECT_DISTRIBUTION
+    @objc private func openTipPage() { NSWorkspace.shared.open(Self.tipURL) }
+    #endif
 
     private func showNotificationsDeniedAlert() {
         let alert = NSAlert()

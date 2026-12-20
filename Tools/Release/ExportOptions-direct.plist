@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Export for distribution outside the Mac App Store: signed with the
+	     team's Developer ID Application certificate. -->
+	<key>method</key>
+	<string>developer-id</string>
+	<key>teamID</key>
+	<string>9UYBB522EV</string>
+	<key>signingStyle</key>
+	<string>automatic</string>
+	<key>destination</key>
+	<string>export</string>
+</dict>
+</plist>
