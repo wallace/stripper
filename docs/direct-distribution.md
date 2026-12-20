@@ -38,14 +38,41 @@ then notarizes and staples the app and runs the checks Homebrew's cask audit run
 
 ## Publishing a release
 
-1. Bump `MARKETING_VERSION` (and `CURRENT_PROJECT_VERSION`) in `project.yml`, run
-   `xcodegen generate`, and merge to `main`.
-2. Run `Tools/Release/release-direct.sh`.
-3. Tag and release: `git tag -s v<version> -m "Link Stripper <version>"`, push the tag, and
-   `gh release create v<version> build/direct/LinkStripper-<version>.zip`.
-4. In [silkyapps/homebrew-tap](https://github.com/silkyapps/homebrew-tap), set `version`
-   and `sha256` in `Casks/link-stripper.rb`, check with `brew style` and
-   `brew audit --cask --strict --online silkyapps/tap/link-stripper`, and push.
+Releases are automated by `.github/workflows/release.yml`:
 
-The tag is `v` plus the app's version string (`v1.0`), so the cask's download URL can be
+1. `Tools/Release/bump-version.sh 1.2` sets the version, bumps the build number,
+   regenerates the Xcode project and creates `docs/releases/1.2.md`.
+2. Write the release notes in that file (the install section is added for you), then
+   commit and merge to `main`.
+3. Tag and push: `git tag -s v1.2 -m "Link Stripper 1.2" && git push origin v1.2`.
+
+The workflow then checks the tag matches the app version, runs the tests, checks the Xcode
+project matches `project.yml`, builds, signs, notarizes and staples the app, publishes the
+GitHub Release (and re-downloads the zip to verify its checksum), updates the cask in
+[silkyapps/homebrew-tap](https://github.com/silkyapps/homebrew-tap), and runs
+`brew audit` on it.
+
+### Secrets the workflow needs
+
+Set these once under the repo's **Settings › Secrets and variables › Actions**:
+
+| Secret | What it is |
+|---|---|
+| `ASC_KEY_ID`, `ASC_ISSUER_ID` | From App Store Connect › Users and Access › Integrations › App Store Connect API |
+| `ASC_KEY_P8` | The contents of that key's `AuthKey_<id>.p8` file. The key needs the **Admin** role, which cloud-managed Developer ID signing requires; it's also used to notarize |
+| `TAP_TOKEN` | A fine-grained GitHub token with **Contents: read and write** on `silkyapps/homebrew-tap` only |
+
+### By hand
+
+The same steps work locally, using the keychain's notary profile instead of the API key:
+
+```bash
+Tools/Release/release-direct.sh
+git tag -s v1.2 -m "Link Stripper 1.2" && git push origin v1.2
+gh release create v1.2 build/direct/LinkStripper-1.2.zip --title "Link Stripper 1.2" \
+  --notes-file <(Tools/Release/release-notes.sh 1.2 <sha256>)
+Tools/Release/update-cask.sh ../homebrew-tap 1.2 <sha256>   # then commit and push the tap
+```
+
+The tag is `v` plus the app's version string (`v1.2`), so the cask's download URL can be
 built from its `version`.

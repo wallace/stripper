@@ -21,6 +21,16 @@ cd "$(dirname "$0")/../.."
 notarize=1
 [ "${1:-}" = "--no-notarize" ] && notarize=0
 profile=${NOTARY_PROFILE:-silkyapps-notary}
+
+# In CI there's no keychain or Xcode account: an App Store Connect API key (Admin
+# role, for cloud-managed Developer ID signing) does both jobs instead. Set
+# ASC_KEY_PATH (the .p8 file), ASC_KEY_ID and ASC_ISSUER_ID to use it.
+xcode_auth=() notary_auth=(--keychain-profile "$profile")
+if [ -n "${ASC_KEY_PATH:-}" ]; then
+  xcode_auth=(-authenticationKeyPath "$ASC_KEY_PATH" -authenticationKeyID "$ASC_KEY_ID"
+              -authenticationKeyIssuerID "$ASC_ISSUER_ID")
+  notary_auth=(--key "$ASC_KEY_PATH" --key-id "$ASC_KEY_ID" --issuer "$ASC_ISSUER_ID")
+fi
 out=build/direct
 archive=$out/LinkStripper.xcarchive
 export_dir=$out/export
@@ -35,13 +45,13 @@ step "Archiving (Release, universal, DIRECT_DISTRIBUTION)"
 xcodebuild archive -scheme LinkStripper -configuration Release \
   -destination 'generic/platform=macOS' -archivePath "$archive" \
   SWIFT_ACTIVE_COMPILATION_CONDITIONS='$(inherited) DIRECT_DISTRIBUTION' \
-  -allowProvisioningUpdates > "$out/archive.log" 2>&1 \
+  -allowProvisioningUpdates ${xcode_auth[@]+"${xcode_auth[@]}"} > "$out/archive.log" 2>&1 \
   || fail "Archive failed; see $out/archive.log"
 
 step "Exporting with Developer ID"
 xcodebuild -exportArchive -archivePath "$archive" -exportPath "$export_dir" \
   -exportOptionsPlist Tools/Release/ExportOptions-direct.plist \
-  -allowProvisioningUpdates > "$out/export.log" 2>&1 \
+  -allowProvisioningUpdates ${xcode_auth[@]+"${xcode_auth[@]}"} > "$out/export.log" 2>&1 \
   || fail "Export failed; see $out/export.log (no Developer ID Application certificate?)"
 
 version=$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app/Contents/Info.plist")
@@ -69,17 +79,17 @@ if [ $notarize = 0 ]; then
   exit 0
 fi
 
-xcrun notarytool history --keychain-profile "$profile" > /dev/null 2>&1 \
-  || fail "No notary credentials under '$profile'. See the top of this script."
+xcrun notarytool history "${notary_auth[@]}" > /dev/null 2>&1 \
+  || fail "No working notary credentials (keychain profile '$profile' or ASC_KEY_*). See the top of this script."
 
 step "Notarizing (usually a few minutes)"
 ditto -c -k --keepParent "$app" "$out/notarize.zip"
-xcrun notarytool submit "$out/notarize.zip" --keychain-profile "$profile" --wait \
+xcrun notarytool submit "$out/notarize.zip" "${notary_auth[@]}" --wait \
   --output-format json > "$out/notary.json" || true
 status=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("status",""))' "$out/notary.json")
 id=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("id",""))' "$out/notary.json")
 if [ "$status" != "Accepted" ]; then
-  [ -n "$id" ] && xcrun notarytool log "$id" --keychain-profile "$profile" "$out/notary-log.json" || true
+  [ -n "$id" ] && xcrun notarytool log "$id" "${notary_auth[@]}" "$out/notary-log.json" || true
   fail "Notarization $status; see $out/notary-log.json"
 fi
 echo "  accepted ($id)"
@@ -97,3 +107,7 @@ step "Done"
 echo "  $zip"
 echo "  version \"$version\""
 echo "  sha256 \"$sha\""
+# For CI: machine-readable results.
+if [ -n "${GITHUB_OUTPUT:-}" ]; then
+  { echo "version=$version"; echo "zip=$zip"; echo "sha256=$sha"; } >> "$GITHUB_OUTPUT"
+fi
