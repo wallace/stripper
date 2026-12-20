@@ -38,7 +38,7 @@ If Homebrew says the tap isn't trusted, run `brew trust --cask silkyapps/tap/lin
 and try again.
 
 Or download `LinkStripper-<version>.zip` from the
-[latest release](https://github.com/wallace/stripper/releases/latest), unzip it and move
+[latest release](https://github.com/silkyapps/link-stripper/releases/latest), unzip it and move
 **Link Stripper** to `/Applications`. Both are signed with Developer ID and notarized by
 Apple. A Mac App Store version is coming.
 
@@ -47,8 +47,8 @@ Apple. A Mac App Store version is coming.
 You need Xcode, or just the Swift 6 Command Line Tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/wallace/stripper.git
-cd stripper
+git clone https://github.com/silkyapps/link-stripper.git
+cd link-stripper
 ./build-app.sh
 cp -R "build/Link Stripper.app" /Applications/
 ```
@@ -104,7 +104,7 @@ Turn off Launch at Login if you enabled it, quit Link Stripper from its menu, th
 New tracking parameters reach the maintainer two ways, both as GitHub issues labelled
 `new-tracker`:
 
-- **From users:** the [Report a missed tracker](https://github.com/wallace/stripper/issues/new?template=missed-tracker.yml)
+- **From users:** the [Report a missed tracker](https://github.com/silkyapps/link-stripper/issues/new?template=missed-tracker.yml)
   issue form, which the app's **Report a Missed Tracker…** item opens pre-filled. The same
   item can open a pre-filled email to hello@silkyapps.com instead.
 - **From public lists:** the weekly *Tracker watch* workflow

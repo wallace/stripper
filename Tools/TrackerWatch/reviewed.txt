@@ -3,3 +3,8 @@
 #   name          ignore on every site
 #   name host     ignore on that site only
 # Add a short reason after a #.
+keywords amazon.com          # the search terms on Amazon search pages
+rnid amazon.com              # a search-results refinement (department, brand)
+qualifier amazon.com         # part of Amazon search queries
+field-lbr_brands_browse-bin amazon.com   # Amazon's brand filter
+th amazon.com                # selects which product variant is shown
