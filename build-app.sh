@@ -18,7 +18,7 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleIdentifier</key><string>io.github.wallace.stripper</string>
+    <key>CFBundleIdentifier</key><string>com.silkyapps.linkstripper</string>
     <key>CFBundleName</key><string>Link Stripper</string>
     <key>CFBundleDisplayName</key><string>Link Stripper</string>
     <key>CFBundleExecutable</key><string>Stripper</string>
@@ -28,7 +28,7 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
     <key>CFBundleVersion</key><string>1</string>
     <key>LSMinimumSystemVersion</key><string>14.0</string>
     <key>LSUIElement</key><true/>
-    <key>NSHumanReadableCopyright</key><string></string>
+    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Silky Apps</string>
 </dict>
 </plist>
 PLIST

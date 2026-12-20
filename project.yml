@@ -15,7 +15,7 @@ settings:
     MACOSX_DEPLOYMENT_TARGET: "14.0"
     # Set your Apple Developer Team ID here, or pick the team in Xcode's
     # Signing & Capabilities tab.
-    DEVELOPMENT_TEAM: ""
+    DEVELOPMENT_TEAM: "9UYBB522EV"
     CODE_SIGN_STYLE: Automatic
 targets:
   StripperCore:
@@ -28,6 +28,8 @@ targets:
     sources:
       - Sources/Stripper
       - Resources/Assets.xcassets
+      - path: App/PrivacyInfo.xcprivacy
+        buildPhase: resources
     dependencies:
       - target: StripperCore
     info:
@@ -41,7 +43,7 @@ targets:
         LSApplicationCategoryType: public.app-category.utilities
         LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
         ITSAppUsesNonExemptEncryption: false
-        NSHumanReadableCopyright: Copyright © 2026 Jonathan R. Wallace
+        NSHumanReadableCopyright: Copyright © 2026 Silky Apps
     entitlements:
       path: App/LinkStripper.entitlements
       properties:
@@ -50,16 +52,28 @@ targets:
       base:
         PRODUCT_NAME: Link Stripper
         PRODUCT_MODULE_NAME: LinkStripper
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.wallace.stripper
+        PRODUCT_BUNDLE_IDENTIFIER: com.silkyapps.linkstripper
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ENABLE_HARDENED_RUNTIME: YES
         COMBINE_HIDPI_IMAGES: YES
         # Images are loaded by name; skip generated asset symbols.
         ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+  StripperCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests/StripperCoreTests]
+    dependencies:
+      - target: StripperCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.silkyapps.linkstripper.tests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   LinkStripper:
     build:
       targets:
         LinkStripper: all
+    test:
+      targets: [StripperCoreTests]
     archive:
       config: Release

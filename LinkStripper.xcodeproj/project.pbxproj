@@ -8,11 +8,15 @@
 
 /* Begin PBXBuildFile section */
 		0C5B571E327AB3951A6472B5 /* Notifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33255CB153E1891177B383E /* Notifier.swift */; };
+		269219DDBB2AC61ED2760ABB /* libStripperCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 917B90EB3C61EC66666BD689 /* libStripperCore.a */; };
 		2F83C28A0A83326217007573 /* libStripperCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 917B90EB3C61EC66666BD689 /* libStripperCore.a */; };
 		34B8F4062CAD2C44AC46D256 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06E617836F1D6186A015715A /* main.swift */; };
 		42F248A612F6B40D15374389 /* ClipboardMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DD20713CE97226ADCCFA7D /* ClipboardMonitor.swift */; };
+		5B80C3A95E471F7454DF7AC9 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E064813C18E5E6B9459E65BE /* WelcomeView.swift */; };
 		5F8BCD6339FF8858E7931736 /* TrackingRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = F354C1291346D11D3368F4C0 /* TrackingRules.swift */; };
+		87A708B6E6EAAFA0B3EC185D /* URLCleanerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799FB65D3D1648DA84C1285B /* URLCleanerTests.swift */; };
 		BD1CBC9BD4AC42BF06027388 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 496FD425116229E64CC4D934 /* Assets.xcassets */; };
+		CDCDA208C0DA8F5359647FA8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 204E3BEE6E7DC3C3983F1A17 /* PrivacyInfo.xcprivacy */; };
 		DB35597DA20E335E04694930 /* URLCleaner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 766F00BFBE580A9A4AC2F4E1 /* URLCleaner.swift */; };
 /* End PBXBuildFile section */
 
@@ -24,15 +28,26 @@
 			remoteGlobalIDString = DF0953B01520C2717C934D55;
 			remoteInfo = StripperCore;
 		};
+		42C20BF1A956B23D0E5AFAE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1F1F8EC2CF8AEE61EDC98B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DF0953B01520C2717C934D55;
+			remoteInfo = StripperCore;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		06E617836F1D6186A015715A /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		204E3BEE6E7DC3C3983F1A17 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		388F2976F9EB19FB83C4923F /* LinkStripper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LinkStripper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		496FD425116229E64CC4D934 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		57DD20713CE97226ADCCFA7D /* ClipboardMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardMonitor.swift; sourceTree = "<group>"; };
+		5F65E66E62EB62CBB9D7A134 /* StripperCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StripperCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		766F00BFBE580A9A4AC2F4E1 /* URLCleaner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLCleaner.swift; sourceTree = "<group>"; };
+		799FB65D3D1648DA84C1285B /* URLCleanerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLCleanerTests.swift; sourceTree = "<group>"; };
 		917B90EB3C61EC66666BD689 /* libStripperCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libStripperCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E064813C18E5E6B9459E65BE /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		F33255CB153E1891177B383E /* Notifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifier.swift; sourceTree = "<group>"; };
 		F354C1291346D11D3368F4C0 /* TrackingRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingRules.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -46,9 +61,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3D9CC88777408DA9B8B05005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				269219DDBB2AC61ED2760ABB /* libStripperCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		3926EF5C0FA7DED910AC82DC /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				BEC99A39BDE586EA34473A4F /* StripperCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		4550096078649B4D927C1D09 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
@@ -63,6 +94,7 @@
 			children = (
 				917B90EB3C61EC66666BD689 /* libStripperCore.a */,
 				388F2976F9EB19FB83C4923F /* LinkStripper.app */,
+				5F65E66E62EB62CBB9D7A134 /* StripperCoreTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -73,6 +105,7 @@
 				57DD20713CE97226ADCCFA7D /* ClipboardMonitor.swift */,
 				06E617836F1D6186A015715A /* main.swift */,
 				F33255CB153E1891177B383E /* Notifier.swift */,
+				E064813C18E5E6B9459E65BE /* WelcomeView.swift */,
 			);
 			path = Stripper;
 			sourceTree = "<group>";
@@ -85,13 +118,31 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
+		BEC99A39BDE586EA34473A4F /* StripperCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				799FB65D3D1648DA84C1285B /* URLCleanerTests.swift */,
+			);
+			path = StripperCoreTests;
+			sourceTree = "<group>";
+		};
 		D28D74F0C0E9AD827094FEE2 = {
 			isa = PBXGroup;
 			children = (
+				E2E66FC25A2447F5CA1232C6 /* App */,
 				B8C6B18A6698E1B831C593C0 /* Resources */,
 				4550096078649B4D927C1D09 /* Sources */,
+				3926EF5C0FA7DED910AC82DC /* Tests */,
 				5841404494A38A431A238197 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		E2E66FC25A2447F5CA1232C6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				204E3BEE6E7DC3C3983F1A17 /* PrivacyInfo.xcprivacy */,
+			);
+			path = App;
 			sourceTree = "<group>";
 		};
 		EA487E6862B102E672A9A874 /* StripperCore */ = {
@@ -106,6 +157,25 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		017877748FFBC6B4A646774D /* StripperCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E1EC58D068D517361390320 /* Build configuration list for PBXNativeTarget "StripperCoreTests" */;
+			buildPhases = (
+				DCAE5B0BA3F77847261B3814 /* Sources */,
+				3D9CC88777408DA9B8B05005 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCF9F916AC3F6E4672B83E03 /* PBXTargetDependency */,
+			);
+			name = StripperCoreTests;
+			packageProductDependencies = (
+			);
+			productName = StripperCoreTests;
+			productReference = 5F65E66E62EB62CBB9D7A134 /* StripperCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		2C163DDE4ED93B817D5CBC82 /* LinkStripper */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = C5D7A5AE5FE2FCABBE1E175B /* Build configuration list for PBXNativeTarget "LinkStripper" */;
@@ -151,14 +221,18 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					017877748FFBC6B4A646774D = {
+						DevelopmentTeam = 9UYBB522EV;
+						ProvisioningStyle = Automatic;
+					};
 					2C163DDE4ED93B817D5CBC82 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 9UYBB522EV;
 						ProvisioningStyle = Automatic;
 					};
 					DF0953B01520C2717C934D55 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 9UYBB522EV;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -179,6 +253,7 @@
 			targets = (
 				DF0953B01520C2717C934D55 /* StripperCore */,
 				2C163DDE4ED93B817D5CBC82 /* LinkStripper */,
+				017877748FFBC6B4A646774D /* StripperCoreTests */,
 			);
 		};
 /* End PBXProject section */
@@ -189,6 +264,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				BD1CBC9BD4AC42BF06027388 /* Assets.xcassets in Resources */,
+				CDCDA208C0DA8F5359647FA8 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -220,7 +296,16 @@
 			files = (
 				42F248A612F6B40D15374389 /* ClipboardMonitor.swift in Sources */,
 				0C5B571E327AB3951A6472B5 /* Notifier.swift in Sources */,
+				5B80C3A95E471F7454DF7AC9 /* WelcomeView.swift in Sources */,
 				34B8F4062CAD2C44AC46D256 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCAE5B0BA3F77847261B3814 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87A708B6E6EAAFA0B3EC185D /* URLCleanerTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +321,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		DCF9F916AC3F6E4672B83E03 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DF0953B01520C2717C934D55 /* StripperCore */;
+			targetProxy = 42C20BF1A956B23D0E5AFAE3 /* PBXContainerItemProxy */;
+		};
 		FFF8AE7D35528D4A4E0DD4FD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = DF0953B01520C2717C934D55 /* StripperCore */;
@@ -261,7 +351,7 @@
 					"$(inherited)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.wallace.stripper;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper;
 				PRODUCT_MODULE_NAME = LinkStripper;
 				PRODUCT_NAME = "Link Stripper";
 				SDKROOT = macosx;
@@ -305,7 +395,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 9UYBB522EV;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -332,6 +422,26 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6C90FFF0D56064AAF395D17F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper.tests;
+				SDKROOT = macosx;
 			};
 			name = Debug;
 		};
@@ -365,9 +475,29 @@
 					"$(inherited)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.wallace.stripper;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper;
 				PRODUCT_MODULE_NAME = LinkStripper;
 				PRODUCT_NAME = "Link Stripper";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A1B01A2D6F616E0873183A98 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper.tests;
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -422,7 +552,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 9UYBB522EV;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -448,6 +578,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2E1EC58D068D517361390320 /* Build configuration list for PBXNativeTarget "StripperCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C90FFF0D56064AAF395D17F /* Debug */,
+				A1B01A2D6F616E0873183A98 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		39D7CAA25E3EFE887A9AB499 /* Build configuration list for PBXNativeTarget "StripperCore" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
