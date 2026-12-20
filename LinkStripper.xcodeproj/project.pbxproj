@@ -11,9 +11,11 @@
 		269219DDBB2AC61ED2760ABB /* libStripperCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 917B90EB3C61EC66666BD689 /* libStripperCore.a */; };
 		2F83C28A0A83326217007573 /* libStripperCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 917B90EB3C61EC66666BD689 /* libStripperCore.a */; };
 		34B8F4062CAD2C44AC46D256 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06E617836F1D6186A015715A /* main.swift */; };
+		42CD460BDFA58311956D08EB /* MissedTrackerReportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2676953A7C35B1EBE86231D2 /* MissedTrackerReportTests.swift */; };
 		42F248A612F6B40D15374389 /* ClipboardMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DD20713CE97226ADCCFA7D /* ClipboardMonitor.swift */; };
 		5B80C3A95E471F7454DF7AC9 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E064813C18E5E6B9459E65BE /* WelcomeView.swift */; };
 		5F8BCD6339FF8858E7931736 /* TrackingRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = F354C1291346D11D3368F4C0 /* TrackingRules.swift */; };
+		73E7F377B6BB674572382680 /* MissedTrackerReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA3A55D29F80BEAAD1619E4 /* MissedTrackerReport.swift */; };
 		87A708B6E6EAAFA0B3EC185D /* URLCleanerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799FB65D3D1648DA84C1285B /* URLCleanerTests.swift */; };
 		BD1CBC9BD4AC42BF06027388 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 496FD425116229E64CC4D934 /* Assets.xcassets */; };
 		CDCDA208C0DA8F5359647FA8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 204E3BEE6E7DC3C3983F1A17 /* PrivacyInfo.xcprivacy */; };
@@ -40,6 +42,7 @@
 /* Begin PBXFileReference section */
 		06E617836F1D6186A015715A /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		204E3BEE6E7DC3C3983F1A17 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2676953A7C35B1EBE86231D2 /* MissedTrackerReportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissedTrackerReportTests.swift; sourceTree = "<group>"; };
 		388F2976F9EB19FB83C4923F /* LinkStripper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LinkStripper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		496FD425116229E64CC4D934 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		57DD20713CE97226ADCCFA7D /* ClipboardMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardMonitor.swift; sourceTree = "<group>"; };
@@ -50,6 +53,7 @@
 		E064813C18E5E6B9459E65BE /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		F33255CB153E1891177B383E /* Notifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifier.swift; sourceTree = "<group>"; };
 		F354C1291346D11D3368F4C0 /* TrackingRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingRules.swift; sourceTree = "<group>"; };
+		FFA3A55D29F80BEAAD1619E4 /* MissedTrackerReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissedTrackerReport.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -121,6 +125,7 @@
 		BEC99A39BDE586EA34473A4F /* StripperCoreTests */ = {
 			isa = PBXGroup;
 			children = (
+				2676953A7C35B1EBE86231D2 /* MissedTrackerReportTests.swift */,
 				799FB65D3D1648DA84C1285B /* URLCleanerTests.swift */,
 			);
 			path = StripperCoreTests;
@@ -148,6 +153,7 @@
 		EA487E6862B102E672A9A874 /* StripperCore */ = {
 			isa = PBXGroup;
 			children = (
+				FFA3A55D29F80BEAAD1619E4 /* MissedTrackerReport.swift */,
 				F354C1291346D11D3368F4C0 /* TrackingRules.swift */,
 				766F00BFBE580A9A4AC2F4E1 /* URLCleaner.swift */,
 			);
@@ -305,6 +311,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				42CD460BDFA58311956D08EB /* MissedTrackerReportTests.swift in Sources */,
 				87A708B6E6EAAFA0B3EC185D /* URLCleanerTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -313,6 +320,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				73E7F377B6BB674572382680 /* MissedTrackerReport.swift in Sources */,
 				5F8BCD6339FF8858E7931736 /* TrackingRules.swift in Sources */,
 				DB35597DA20E335E04694930 /* URLCleaner.swift in Sources */,
 			);

@@ -177,6 +177,7 @@ let menuRows: [MenuRow] = [
     .item("About Link Stripper"),
     .item("Privacy Policy"),
     .item("Get Support…"),
+    .item("Report a Missed Tracker…"),
     .separator,
     .item("Quit Link Stripper", shortcut: "⌘Q"),
 ]

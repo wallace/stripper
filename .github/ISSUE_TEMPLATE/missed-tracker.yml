@@ -1,0 +1,39 @@
+name: Report a missed tracker
+description: A link still had tracking in it after Link Stripper cleaned it.
+title: "Missed tracker: "
+labels: ["new-tracker"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping Link Stripper catch more trackers.
+        **This report is public.** Before submitting, remove anything personal from the link, such as your name, email address, account or order numbers.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The link as Link Stripper left it (personal details removed).
+      placeholder: https://example.com/page?id=12&tracker=abc
+    validations:
+      required: true
+  - type: input
+    id: parameters
+    attributes:
+      label: Which part is the tracker?
+      description: The parameter names you think should be removed, if you know.
+      placeholder: tracker, ref_id
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did the link come from?
+      options:
+        - A website
+        - An app's Share or Copy Link button
+        - An email or newsletter
+        - Somewhere else
+  - type: input
+    id: version
+    attributes:
+      label: Link Stripper version
+      description: Shown in About Link Stripper.
+      placeholder: "1.0"
