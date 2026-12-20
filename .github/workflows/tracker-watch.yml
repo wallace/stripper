@@ -1,0 +1,71 @@
+# Weekly check for tracking parameters that Link Stripper doesn't remove yet.
+# Compares the public ClearURLs and AdGuard lists with the app's own rules
+# (Tools/TrackerWatch) and keeps one open "Tracker watch" issue up to date.
+# Parameters that are new since the last run are posted as a comment, which
+# is what notifies you.
+name: Tracker watch
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays 13:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: tracker-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: macos-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OUT: build/tracker-watch
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find parameters Link Stripper doesn't handle
+        run: Tools/TrackerWatch/find-new-trackers.sh "$OUT"
+
+      - name: Load the current Tracker watch issue
+        id: issue
+        run: |
+          number=$(gh issue list --label tracker-watch --state open --limit 1 --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          if [ -n "$number" ]; then
+            gh issue view "$number" --json body --jq .body > "$OUT/previous-body.md"
+          else
+            echo "-" > "$OUT/previous-body.md"
+          fi
+
+      - name: Build the report
+        run: |
+          prev="$OUT/previous-body.md"
+          [ "$(cat "$prev")" = "-" ] && prev="-"
+          python3 Tools/TrackerWatch/report.py "$OUT/unhandled.jsonl" "$prev" "$OUT/body.md" "$OUT/comment.md"
+
+      - name: Update the issue
+        run: |
+          number="${{ steps.issue.outputs.number }}"
+          if [ -z "$number" ]; then
+            gh label create tracker-watch --color FFDB66 --description "Weekly tracker report" 2>/dev/null || true
+            gh label create new-tracker --color D93F0B --description "A tracking parameter to consider handling" 2>/dev/null || true
+            gh issue create --title "Tracker watch: parameters Link Stripper doesn't remove yet" \
+              --label tracker-watch --label new-tracker --body-file "$OUT/body.md"
+          else
+            gh issue edit "$number" --body-file "$OUT/body.md"
+            if [ -s "$OUT/comment.md" ]; then
+              gh issue comment "$number" --body-file "$OUT/comment.md"
+            fi
+          fi
+
+      - name: Keep the full lists
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tracker-watch
+          path: build/tracker-watch/*.jsonl
+          retention-days: 30
