@@ -151,14 +151,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					2C163DDE4ED93B817D5CBC82 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 9UYBB522EV;
 						ProvisioningStyle = Automatic;
 					};
 					DF0953B01520C2717C934D55 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 9UYBB522EV;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -261,7 +261,7 @@
 					"$(inherited)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.wallace.stripper;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper;
 				PRODUCT_MODULE_NAME = LinkStripper;
 				PRODUCT_NAME = "Link Stripper";
 				SDKROOT = macosx;
@@ -305,7 +305,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 9UYBB522EV;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -365,7 +365,7 @@
 					"$(inherited)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.wallace.stripper;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silkyapps.linkstripper;
 				PRODUCT_MODULE_NAME = LinkStripper;
 				PRODUCT_NAME = "Link Stripper";
 				SDKROOT = macosx;
@@ -422,7 +422,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 9UYBB522EV;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;

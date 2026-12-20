@@ -5,7 +5,7 @@
 1. **Pick your team in Xcode.** Open `LinkStripper.xcodeproj`, select the
    *LinkStripper* target › *Signing & Capabilities*, and choose your team. Keep
    "Automatically manage signing" on. Xcode creates the certificates, the App ID
-   `io.github.wallace.stripper` and the provisioning profile for you. (Or put your Team ID
+   `com.silkyapps.linkstripper` and the provisioning profile for you. (Or put your Team ID
    in `DEVELOPMENT_TEAM` in `project.yml` and run `xcodegen generate`.)
 2. **Create the app in App Store Connect.** <https://appstoreconnect.apple.com> › Apps ›
    **+** › New App:
@@ -13,7 +13,7 @@
    - Name: Link Stripper (must be unique on the store; if taken, try "Link Stripper –
      Clean URLs")
    - Primary language: English (U.S.)
-   - Bundle ID: `io.github.wallace.stripper`
+   - Bundle ID: `com.silkyapps.linkstripper`
    - SKU: `linkstripper-mac`
 
 ## Each release
@@ -34,7 +34,7 @@
 | Category | Utilities |
 | Price | Free |
 | Age rating | 4+ (answer "None" to everything) |
-| Copyright | 2026 Jonathan R. Wallace |
+| Copyright | 2026 Silky Apps |
 | Support URL | https://github.com/wallace/stripper/issues |
 | Marketing URL | https://github.com/wallace/stripper |
 | Privacy Policy URL | https://github.com/wallace/stripper/blob/main/PRIVACY.md |
