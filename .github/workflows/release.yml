@@ -1,0 +1,113 @@
+# Publishes a direct-download (Homebrew) release when a version tag is pushed.
+#
+#   Tools/Release/bump-version.sh 1.2     # then write docs/releases/1.2.md, merge to main
+#   git tag -s v1.2 -m "Link Stripper 1.2" && git push origin v1.2
+#
+# Builds, signs with Developer ID, notarizes and staples the app; publishes the
+# GitHub Release with the zip; and updates the cask in silkyapps/homebrew-tap.
+#
+# Repository secrets it needs (Settings > Secrets and variables > Actions):
+#   ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8   App Store Connect API key with the Admin
+#                                            role (signs with the cloud-managed Developer
+#                                            ID certificate and notarizes)
+#   TAP_TOKEN                                fine-grained token with Contents: read and
+#                                            write on silkyapps/homebrew-tap only
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: macos-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check secrets are set
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          TAP_TOKEN: ${{ secrets.TAP_TOKEN }}
+        run: |
+          missing=""
+          for s in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 TAP_TOKEN; do
+            [ -n "${!s}" ] || missing="$missing $s"
+          done
+          [ -z "$missing" ] || { echo "::error::Missing repository secrets:$missing (see the top of release.yml)"; exit 1; }
+
+      - name: Check the tag matches the app version and has notes
+        run: |
+          version=$(sed -n 's/^ *MARKETING_VERSION: "\(.*\)"/\1/p' project.yml)
+          [ "$TAG" = "v$version" ] || { echo "::error::Tag $TAG doesn't match MARKETING_VERSION $version in project.yml"; exit 1; }
+          [ -f "docs/releases/$version.md" ] || { echo "::error::Missing docs/releases/$version.md"; exit 1; }
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Run the tests
+        run: swift test
+
+      - name: Check the Xcode project is up to date
+        run: |
+          # The committed project must match project.yml.
+          brew install xcodegen >/dev/null
+          xcodegen generate >/dev/null
+          git diff --exit-code -- LinkStripper.xcodeproj || { echo "::error::LinkStripper.xcodeproj is out of date; run xcodegen generate"; exit 1; }
+
+      - name: Build, sign, notarize and staple
+        id: build
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          export ASC_KEY_PATH="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
+          printf '%s\n' "$ASC_KEY_P8" > "$ASC_KEY_PATH"
+          chmod 600 "$ASC_KEY_PATH"
+          Tools/Release/release-direct.sh
+
+      - name: Keep build logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-logs
+          path: build/direct/*.log
+          retention-days: 14
+
+      - name: Publish the GitHub Release
+        run: |
+          Tools/Release/release-notes.sh "$VERSION" "${{ steps.build.outputs.sha256 }}" > "$RUNNER_TEMP/notes.md"
+          gh release create "$TAG" "${{ steps.build.outputs.zip }}" \
+            --title "Link Stripper $VERSION" --notes-file "$RUNNER_TEMP/notes.md" --verify-tag
+          # Make sure what users download is what was built.
+          gh release download "$TAG" --pattern "LinkStripper-$VERSION.zip" --dir "$RUNNER_TEMP/check"
+          echo "${{ steps.build.outputs.sha256 }}  $RUNNER_TEMP/check/LinkStripper-$VERSION.zip" | shasum -a 256 -c
+
+      - name: Update the Homebrew cask
+        env:
+          TAP_TOKEN: ${{ secrets.TAP_TOKEN }}
+        run: |
+          tap="$RUNNER_TEMP/homebrew-tap"
+          git clone --depth 1 "https://x-access-token:$TAP_TOKEN@github.com/silkyapps/homebrew-tap.git" "$tap"
+          Tools/Release/update-cask.sh "$tap" "$VERSION" "${{ steps.build.outputs.sha256 }}"
+          cd "$tap"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "link-stripper $VERSION"
+          git push
+
+      - name: Audit the published cask
+        run: |
+          brew tap silkyapps/tap
+          brew trust --cask silkyapps/tap/link-stripper || true
+          brew audit --cask --strict --online silkyapps/tap/link-stripper
