@@ -31,4 +31,41 @@ struct ImportedRulesTests {
         #expect(TrackingRules.default.shouldStrip(parameter: "tag", host: "www.amazon.fr"))
         #expect(!TrackingRules.default.shouldStrip(parameter: "q", host: "example.com"))
     }
+
+    // Reviewed 2026-12-20: tracking removed, parameters that do real work kept.
+
+    @Test func googleKeepsRedirectAndSearchParameters() {
+        let r = cleaner.clean("https://www.google.com/url?q=https://example.com&sa=D&usg=AOv&cd=1&pcampaignid=x&esrc=s")
+        #expect(r?.cleaned == "https://www.google.com/url?q=https://example.com&sa=D&usg=AOv&cd=1")
+    }
+
+    @Test func facebookKeepsPageIdentifiers() {
+        let r = cleaner.clean("https://www.facebook.com/profile.php?id=4&pageid=9&eid=ARx&comment_tracking=y")
+        #expect(r?.cleaned == "https://www.facebook.com/profile.php?id=4&pageid=9")
+    }
+
+    @Test func bilibiliKeepsUserIdsAndCallbacks() {
+        let r = cleaner.clean("https://www.bilibili.com/video/BV1?mid=7&callback=x&spm_id_from=333&vd_source=abc")
+        #expect(r?.cleaned == "https://www.bilibili.com/video/BV1?mid=7&callback=x")
+    }
+
+    @Test func keepsGiftArticleTokens() {
+        #expect(cleaner.clean("https://www.hs.fi/a/123?share=abc") == nil)
+        #expect(cleaner.clean("https://www.thetimes.co.uk/article/x?shareToken=abc") == nil)
+    }
+
+    @Test func keepsFiltersRegionsAndDownloads() {
+        #expect(cleaner.clean("https://s.taobao.com/search?q=tea&price=10-20") == nil)
+        #expect(cleaner.clean("https://ya.ru/search?text=tea&lr=213") == nil)
+        #expect(cleaner.clean("https://www.mozilla.org/firefox/download/?platform=mac") == nil)
+    }
+
+    @Test func stripsReviewedSiteTrackers() {
+        #expect(cleaner.clean("https://www.nytimes.com/2026/12/20/a.html?smid=url-share")?.cleaned
+                == "https://www.nytimes.com/2026/12/20/a.html")
+        #expect(cleaner.clean("https://www.theguardian.com/world/x?CMP=share_btn_url")?.cleaned
+                == "https://www.theguardian.com/world/x")
+        #expect(cleaner.clean("https://www.tiktok.com/@a/video/1?share_app_name=x&_d=y")?.cleaned
+                == "https://www.tiktok.com/@a/video/1")
+    }
 }
