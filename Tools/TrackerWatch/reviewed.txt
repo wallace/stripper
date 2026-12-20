@@ -1,0 +1,5 @@
+# Parameters looked at and deliberately NOT added to the rules, so the weekly
+# tracker report stops listing them. One per line:
+#   name          ignore on every site
+#   name host     ignore on that site only
+# Add a short reason after a #.

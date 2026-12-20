@@ -77,6 +77,7 @@ settings. The banana flashes in colour each time a link is cleaned. The menu has
 | About Link Stripper | Version, privacy policy and support links |
 | Privacy Policy | Open the privacy policy |
 | Get Support… | Open the support page |
+| Report a Missed Tracker… | Open a pre-filled GitHub issue or email for a link that still has tracking in it (uses the link on the clipboard; nothing is sent unless you send it) |
 | Leave a Tip… | Open the [Ko-fi tip jar](https://ko-fi.com/silkyapps) (Homebrew and download builds only) |
 | Quit Link Stripper | Quit the app |
 
@@ -97,6 +98,21 @@ printf 'https://example.com/?id=1&utm_source=test' | pbcopy; sleep 1; pbpaste
 Turn off Launch at Login if you enabled it, quit Link Stripper from its menu, then delete
 `/Applications/Link Stripper.app`. If you installed it with Homebrew, run
 `brew uninstall --cask --zap link-stripper` instead; `--zap` also removes its settings.
+
+## Tracker reports
+
+New tracking parameters reach the maintainer two ways, both as GitHub issues labelled
+`new-tracker`:
+
+- **From users:** the [Report a missed tracker](https://github.com/wallace/stripper/issues/new?template=missed-tracker.yml)
+  issue form, which the app's **Report a Missed Tracker…** item opens pre-filled. The same
+  item can open a pre-filled email to hello@silkyapps.com instead.
+- **From public lists:** the weekly *Tracker watch* workflow
+  ([`.github/workflows/tracker-watch.yml`](.github/workflows/tracker-watch.yml)) compares
+  the [ClearURLs](https://github.com/ClearURLs/Rules) and AdGuard URL Tracking lists with
+  the app's own rules and keeps one open "Tracker watch" issue up to date, commenting when
+  new parameters appear. Run it locally with `Tools/TrackerWatch/find-new-trackers.sh`.
+  Parameters you decide not to add go in `Tools/TrackerWatch/reviewed.txt`.
 
 ## Development
 

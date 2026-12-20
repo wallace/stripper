@@ -18,10 +18,15 @@ any personal data.
   the menu. It is gone when the app quits.
 - Your settings (on/off, notifications and whether you've seen the welcome window) are
   stored locally by macOS.
+- **Report a Missed Tracker…** reads the clipboard only when you choose it. If the
+  clipboard holds a web link, it puts that link into a report that opens in your browser
+  (a GitHub issue) or your mail app (an email to Silky Apps). Nothing is sent unless you
+  send it there yourself, and you can edit the link first.
 
 **What the app does not do**
 
-- It makes no network connections, so nothing you copy ever leaves your Mac.
+- It makes no network connections itself, so nothing you copy leaves your Mac unless you
+  choose to send a report.
 - It includes no analytics, advertising, tracking, or third-party SDKs.
 - It does not create accounts or ask for any personal information.
 

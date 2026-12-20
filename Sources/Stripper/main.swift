@@ -80,6 +80,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             ("About Link Stripper", #selector(showAbout)),
             ("Privacy Policy", #selector(openPrivacyPolicy)),
             ("Get Support…", #selector(openSupport)),
+            ("Report a Missed Tracker…", #selector(reportMissedTracker)),
         ]
         #if DIRECT_DISTRIBUTION
         items.append(("Leave a Tip…", #selector(openTipPage)))
@@ -282,6 +283,45 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     @objc private func openPrivacyPolicy() { NSWorkspace.shared.open(Self.privacyURL) }
 
     @objc private func openSupport() { NSWorkspace.shared.open(Self.supportURL) }
+
+    /// Offers a pre-filled GitHub issue or email for a link that still has tracking
+    /// in it. Uses the link on the clipboard, if there is one. Nothing is sent from
+    /// here: the browser or mail app opens and the user decides whether to send.
+    @objc private func reportMissedTracker() {
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
+        let report = MissedTrackerReport(
+            clipboardText: NSPasteboard.general.string(forType: .string), appVersion: version)
+
+        let alert = NSAlert()
+        alert.messageText = "Report a missed tracker"
+        if let link = report.link {
+            alert.informativeText = """
+                This opens a report with the link on your clipboard:
+
+                \(link)
+
+                Remove anything personal from it, such as names, email addresses or \
+                account numbers, before you send it. GitHub reports are public.
+                """
+        } else {
+            alert.informativeText = """
+                Copy the link that still has tracking in it, then choose this again to \
+                fill it in automatically. Or open a report now and paste the link yourself.
+
+                Remove anything personal from the link before you send it. GitHub reports \
+                are public.
+                """
+        }
+        alert.addButton(withTitle: "Report on GitHub")
+        alert.addButton(withTitle: "Email Silky Apps")
+        alert.addButton(withTitle: "Cancel")
+        NSApp.activate()
+        switch alert.runModal() {
+        case .alertFirstButtonReturn: NSWorkspace.shared.open(report.githubURL)
+        case .alertSecondButtonReturn: NSWorkspace.shared.open(report.emailURL)
+        default: break
+        }
+    }
 
     #if DIRECT_DISTRIBUTION
     @objc private func openTipPage() { NSWorkspace.shared.open(Self.tipURL) }
