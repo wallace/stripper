@@ -24,16 +24,27 @@ See [PRIVACY.md](PRIVACY.md) for the privacy policy, also published at
 <https://silkyapps.com/link-stripper/privacy/>. Help for users is at
 <https://silkyapps.com/link-stripper/support/>.
 
-## Requirements
-
-- macOS 14 (Sonoma) or later
-- Xcode, or just the Swift 6 Command Line Tools:
-
-  ```bash
-  xcode-select --install
-  ```
-
 ## Install
+
+Link Stripper needs macOS 14 (Sonoma) or later.
+
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install --cask silkyapps/tap/link-stripper
+```
+
+If Homebrew says the tap isn't trusted, run `brew trust --cask silkyapps/tap/link-stripper`
+and try again.
+
+Or download `LinkStripper-<version>.zip` from the
+[latest release](https://github.com/wallace/stripper/releases/latest), unzip it and move
+**Link Stripper** to `/Applications`. Both are signed with Developer ID and notarized by
+Apple. A Mac App Store version is coming.
+
+### Build from source
+
+You need Xcode, or just the Swift 6 Command Line Tools (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/wallace/stripper.git
@@ -65,7 +76,8 @@ settings. The banana flashes in colour each time a link is cleaned. The menu has
 | Stop Clipboard Prompts… | Shown when macOS is set to ask before Link Stripper reads copied links; explains how to allow it |
 | About Link Stripper | Version, privacy policy and support links |
 | Privacy Policy | Open the privacy policy |
-| Get Support… | Open the issue tracker |
+| Get Support… | Open the support page |
+| Leave a Tip… | Open the [Ko-fi tip jar](https://ko-fi.com/silkyapps) (Homebrew and download builds only) |
 | Quit Link Stripper | Quit the app |
 
 ### Clipboard permission
@@ -83,7 +95,8 @@ printf 'https://example.com/?id=1&utm_source=test' | pbcopy; sleep 1; pbpaste
 ### Uninstall
 
 Turn off Launch at Login if you enabled it, quit Link Stripper from its menu, then delete
-`/Applications/Link Stripper.app`.
+`/Applications/Link Stripper.app`. If you installed it with Homebrew, run
+`brew uninstall --cask --zap link-stripper` instead; `--zap` also removes its settings.
 
 ## Development
 
@@ -110,9 +123,10 @@ With only the Command Line Tools, point the compiler at the Swift Testing macro 
 swift test -Xswiftc -plugin-path -Xswiftc /Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing
 ```
 
-## Releasing to the Mac App Store
+## Releasing
 
-See [docs/app-store.md](docs/app-store.md).
+- Mac App Store: see [docs/app-store.md](docs/app-store.md).
+- Homebrew and direct download: see [docs/direct-distribution.md](docs/direct-distribution.md).
 
 ## Acknowledgements
 

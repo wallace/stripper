@@ -35,3 +35,17 @@ then notarizes and staples the app and runs the checks Homebrew's cask audit run
   ```
 
   Set `NOTARY_PROFILE` to use a different profile name.
+
+## Publishing a release
+
+1. Bump `MARKETING_VERSION` (and `CURRENT_PROJECT_VERSION`) in `project.yml`, run
+   `xcodegen generate`, and merge to `main`.
+2. Run `Tools/Release/release-direct.sh`.
+3. Tag and release: `git tag -s v<version> -m "Link Stripper <version>"`, push the tag, and
+   `gh release create v<version> build/direct/LinkStripper-<version>.zip`.
+4. In [silkyapps/homebrew-tap](https://github.com/silkyapps/homebrew-tap), set `version`
+   and `sha256` in `Casks/link-stripper.rb`, check with `brew style` and
+   `brew audit --cask --strict --online silkyapps/tap/link-stripper`, and push.
+
+The tag is `v` plus the app's version string (`v1.0`), so the cask's download URL can be
+built from its `version`.
