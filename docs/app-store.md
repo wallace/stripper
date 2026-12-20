@@ -102,15 +102,23 @@ utm,tracking,privacy,url,clean,clipboard,fbclid,gclid,share,menu bar,links,strip
 
 ## Screenshots
 
-The Mac App Store needs 1 to 10 screenshots at a 16:10 size: 1280×800, 1440×900,
-2560×1600 or 2880×1800. Useful shots:
+`docs/screenshots/` holds four 2880×1800 screenshots, ready to upload in this order:
 
-1. The menu open from the banana, over a browser window.
-2. A "Link cleaned" notification banner.
-3. Before/after of a pasted link (for example in Notes or Messages).
+1. `1-before-after.png`: a tracking link and the clean link it becomes
+2. `2-menu.png`: the menu under the banana
+3. `3-welcome.png`: the welcome window
+4. `4-privacy.png`: the privacy promises
 
-Take them with ⇧⌘5. If your display isn't 16:10, crop or resize to one of the sizes
-above.
+They're generated, so regenerate them after changing the welcome window, the menu or the
+cleaning rules:
+
+```bash
+Tools/Screenshots/make-screenshots.sh
+```
+
+The before/after link is cleaned by the real `URLCleaner`, and the welcome window is the
+real `WelcomeView` rendered off-screen. The menu is drawn from a list in
+`Tools/Screenshots/main.swift`, so update that list when `AppDelegate.buildMenu` changes.
 
 ## Planned
 
