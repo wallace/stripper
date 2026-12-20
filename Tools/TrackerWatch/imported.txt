@@ -208,19 +208,24 @@ __dU__ email.nationalgeographic.com  # AdGuard URL Tracking
 __F__ email.nationalgeographic.com  # AdGuard URL Tracking
 __removesafearea__ m.1688.com  # AdGuard URL Tracking
 __rr ozon.ru  # AdGuard URL Tracking
+__source cnbc.com  # ClearURLs (cnbc.com), reviewed 2026-12-20
 __tn__ trib.al  # AdGuard URL Tracking
+__twitter_impression nypost.com  # ClearURLs (nypost.com), reviewed 2026-12-20
 __ysp detail.chiebukuro.yahoo.co.jp  # AdGuard URL Tracking
 _bdld dragonquest.jp  # AdGuard URL Tracking
 _bg_fs temu.com  # AdGuard URL Tracking
 _caid chexy.co  # AdGuard URL Tracking
 _cvid chexy.co  # AdGuard URL Tracking
+_d tiktok.com  # ClearURLs (tiktok.com), reviewed 2026-12-20
 _eid ck12.org  # AdGuard URL Tracking
 _f sohu.com  # AdGuard URL Tracking
 _fr sp.mbga.jp  # AdGuard URL Tracking
+_from ebay.com  # ClearURLs (ebay), reviewed 2026-12-20
 _from news-postseven.com  # AdGuard URL Tracking
 _from sp.mbga.jp  # AdGuard URL Tracking
 _i douban.com  # AdGuard URL Tracking
 _mid ck12.org  # AdGuard URL Tracking
+_nc_x facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 _oak_freesia_scene temu.com  # AdGuard URL Tracking
 _oak_gallery_order temu.com  # AdGuard URL Tracking
 _oak_mp_inf temu.com  # AdGuard URL Tracking
@@ -230,12 +235,17 @@ _oak_region temu.com  # AdGuard URL Tracking
 _p tumblr.app.link  # AdGuard URL Tracking
 _p_jump_id temu.com  # AdGuard URL Tracking
 _p_rfs temu.com  # AdGuard URL Tracking
+_rdr facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 _rdt_arg ridibooks.com  # AdGuard URL Tracking
 _rdt_idx ridibooks.com  # AdGuard URL Tracking
 _rdt_sid ridibooks.com  # AdGuard URL Tracking
 _ref kitbag.com  # AdGuard URL Tracking
 _ref yahoo-mbga.jp  # AdGuard URL Tracking
 _refId flipkart.com  # AdGuard URL Tracking
+_requestid vitamix.com  # ClearURLs (vitamix.com), reviewed 2026-12-20
+_sc nordwolle.com  # ClearURLs (nordwolle.com), reviewed 2026-12-20
+_sid nordwolle.com  # ClearURLs (nordwolle.com), reviewed 2026-12-20
+_ss nordwolle.com  # ClearURLs (nordwolle.com), reviewed 2026-12-20
 _tp researchgate.net  # AdGuard URL Tracking
 _trans_ sohu.com  # AdGuard URL Tracking
 _unique_id iguru.gr  # AdGuard URL Tracking
@@ -260,6 +270,7 @@ _x_ns_site_id temu.com  # AdGuard URL Tracking
 _x_ns_source temu.com  # AdGuard URL Tracking
 _x_sessn_id temu.com  # AdGuard URL Tracking
 _x_vst_scene temu.com  # AdGuard URL Tracking
+_xtd meetup.com  # ClearURLs (meetup.com), reviewed 2026-12-20
 a newspicks.com  # AdGuard URL Tracking
 a roboform.com  # AdGuard URL Tracking
 a x.com  # AdGuard URL Tracking
@@ -268,23 +279,37 @@ a_aid expressvpn.com  # AdGuard URL Tracking
 a_aid vpnarea.com  # AdGuard URL Tracking
 a_aid wook.pt  # AdGuard URL Tracking
 ab kitbag.com  # AdGuard URL Tracking
+abbucket taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+abbucket tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 abid canadapost-postescanada.ca  # AdGuard URL Tracking
+abid lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 abm video.unext.jp  # AdGuard URL Tracking
 abt_att ozon.ru  # AdGuard URL Tracking
 abTest stripchat.com  # AdGuard URL Tracking
+abtest taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+abtest tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 abTestVariant stripchat.com  # AdGuard URL Tracking
+ac goodreads.com  # ClearURLs (goodreads.com), reviewed 2026-12-20
+acampID bestbuy.com  # ClearURLs (bestbuy.com), reviewed 2026-12-20
 acampid www.bestbuy.com  # AdGuard URL Tracking
 acm lazada.com.ph  # AdGuard URL Tracking
 acm lazada.vn  # AdGuard URL Tracking
+acm taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+acm tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 acr awaliwa.com  # AdGuard URL Tracking
 ACRID newegg.com  # AdGuard URL Tracking
 act cam4.com  # AdGuard URL Tracking
 actBtn scoopzapp.com  # AdGuard URL Tracking
+actCampaignType cafepedagogique.net  # ClearURLs (cafepedagogique.net), reviewed 2026-12-20
+actId cafepedagogique.net  # ClearURLs (cafepedagogique.net), reviewed 2026-12-20
 action stripchat.com  # AdGuard URL Tracking
+action_history facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 ActionID otto.de  # AdGuard URL Tracking
 ActionID ottoversand.at  # AdGuard URL Tracking
+activity_id tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 activityId taobao.com  # AdGuard URL Tracking
 actor_id bandsintown.com  # AdGuard URL Tracking
+actSource cafepedagogique.net  # ClearURLs (cafepedagogique.net), reviewed 2026-12-20
 ad comic.k-manga.jp  # AdGuard URL Tracking
 ad dvdfab.org  # AdGuard URL Tracking
 ad mirtesen.ru  # AdGuard URL Tracking
@@ -295,6 +320,7 @@ ad_flag comic.k-manga.jp  # AdGuard URL Tracking
 ad_id kitbash3d.com  # AdGuard URL Tracking
 ad_id pcmax.jp  # AdGuard URL Tracking
 ad_id shop.asus.com  # AdGuard URL Tracking
+ad_src lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 adblock reddit.app.link  # AdGuard URL Tracking
 adbnr cv-measurement.com  # AdGuard URL Tracking
 adcampaignid bestbuycreators.7tiv.net  # AdGuard URL Tracking
@@ -309,6 +335,7 @@ adgroupid auto.de  # AdGuard URL Tracking
 adid lyf.eu  # AdGuard URL Tracking
 adid my.softbank.jp  # AdGuard URL Tracking
 adid newspicks.com  # AdGuard URL Tracking
+adid nikkei.com  # ClearURLs (nikkei), reviewed 2026-12-20
 adid orbis.co.jp  # AdGuard URL Tracking
 adid tmz.com  # AdGuard URL Tracking
 adid video.unext.jp  # AdGuard URL Tracking
@@ -343,6 +370,7 @@ advertising_id checklink.mail.ru  # AdGuard URL Tracking
 advertising_tracking_enabled checklink.mail.ru  # AdGuard URL Tracking
 adxarea ameblo.jp  # AdGuard URL Tracking
 af 1fichier.com  # AdGuard URL Tracking
+af aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 af comodo.com  # AdGuard URL Tracking
 af darkfans.com  # AdGuard URL Tracking
 af m.otenki.com  # AdGuard URL Tracking
@@ -370,6 +398,7 @@ aff_id cyberghostvpn.com  # AdGuard URL Tracking
 aff_id get.surfshark.net  # AdGuard URL Tracking
 aff_id tradingview.com  # AdGuard URL Tracking
 aff_model iqbroker.com  # AdGuard URL Tracking
+aff_request_id aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 aff_sub clickfunnels.com  # AdGuard URL Tracking
 aff_sub cyberghostvpn.com  # AdGuard URL Tracking
 aff_sub incogni.com  # AdGuard URL Tracking
@@ -420,6 +449,15 @@ AID research-panel.jp  # AdGuard URL Tracking
 aid stacksocial.com  # AdGuard URL Tracking
 aid teknosa.com  # AdGuard URL Tracking
 algo_exp_id aliexpress.com  # AdGuard URL Tracking
+algo_expid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+algo_expid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+algo_pvid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+algo_pvid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+ali_refid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+ali_refid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+ali_trackid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+ali_trackid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+alid indeed.com  # ClearURLs (indeed), reviewed 2026-12-20
 allianceid trip.com  # AdGuard URL Tracking
 am_ko deview.co.jp  # AdGuard URL Tracking
 amc marketing.net.idealo-partner.com  # AdGuard URL Tracking
@@ -430,9 +468,13 @@ and_yjweb bangumi.org  # AdGuard URL Tracking
 android_id checklink.mail.ru  # AdGuard URL Tracking
 ap accounts.adblockplus.org  # AdGuard URL Tracking
 app_id bandsintown.com  # AdGuard URL Tracking
+app_platform xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 app_pvid taobao.com  # AdGuard URL Tracking
+app_version xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 appsrc espn.com  # AdGuard URL Tracking
+apptime xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 apptype urlshare.cn  # AdGuard URL Tracking
+appuid xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 apv accounts.adblockplus.org  # AdGuard URL Tracking
 arf vpnpay.io  # AdGuard URL Tracking
 argsite action.metaffiliation.com  # AdGuard URL Tracking
@@ -464,7 +506,9 @@ attribution_id gofundme.com  # AdGuard URL Tracking
 attribution_sig download.mozilla.org  # AdGuard URL Tracking
 attribution_window elgato.com  # AdGuard URL Tracking
 attrsrc slickdeals.net  # AdGuard URL Tracking
+atyp google.com  # ClearURLs (google), reviewed 2026-12-20
 au slickdeals.net  # AdGuard URL Tracking
+author_share xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 autogen_token checklink.mail.ru  # AdGuard URL Tracking
 av accounts.adblockplus.org  # AdGuard URL Tracking
 avtc ozon.ru  # AdGuard URL Tracking
@@ -472,8 +516,14 @@ avte ozon.ru  # AdGuard URL Tracking
 avts ozon.ru  # AdGuard URL Tracking
 awinaffid awin1.com  # AdGuard URL Tracking
 BannerCode metlife.co.jp  # AdGuard URL Tracking
+bbid m.bilibili.com  # ClearURLs (m.bilibili.com), reviewed 2026-12-20
 bc_pid adorama.com  # AdGuard URL Tracking
 bd_vid awaliwa.com  # AdGuard URL Tracking
+bftRwd taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+bftRwd tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+bftTag taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+bftTag tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+bi vitamix.com  # ClearURLs (vitamix.com), reviewed 2026-12-20
 bid canadapost-postescanada.ca  # AdGuard URL Tracking
 bid fafit24.de  # AdGuard URL Tracking
 bId rd.bizrate.com  # AdGuard URL Tracking
@@ -485,10 +535,13 @@ block iqiyi.com  # AdGuard URL Tracking
 block newspicks.com  # AdGuard URL Tracking
 boosterUid booster.osnova.io  # AdGuard URL Tracking
 brand cyberghostvpn.com  # AdGuard URL Tracking
+broadcast_type live.bilibili.com  # ClearURLs (live.bilibili.com), reviewed 2026-12-20
 browser_dist get.adobe.com  # AdGuard URL Tracking
 browser_type get.adobe.com  # AdGuard URL Tracking
 bt news.yahoo.co.jp  # AdGuard URL Tracking
+buvid bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 bvuuid mirtesen.ru  # AdGuard URL Tracking
+bxid newyorker.com  # ClearURLs (newyorker.com), reviewed 2026-12-20
 bxsign tmall.com  # AdGuard URL Tracking
 c app.5-delivery.ru  # AdGuard URL Tracking
 c awaliwa.com  # AdGuard URL Tracking
@@ -527,6 +580,7 @@ campaign auto.de  # AdGuard URL Tracking
 campaign cybernews.com  # AdGuard URL Tracking
 campaign gettranny.com  # AdGuard URL Tracking
 campaign moffme.com  # AdGuard URL Tracking
+campaign office-partner.de  # ClearURLs (office-partner.de), reviewed 2026-12-20
 campaign online.nojima.co.jp  # AdGuard URL Tracking
 campaign ubereats.com  # AdGuard URL Tracking
 campaign www.alternate.de  # AdGuard URL Tracking
@@ -538,6 +592,7 @@ campaignId stripchat.com  # AdGuard URL Tracking
 campid otto.de  # AdGuard URL Tracking
 campid ottoversand.at  # AdGuard URL Tracking
 campid teknosa.com  # AdGuard URL Tracking
+can_id norml.org  # ClearURLs (norml.org), reviewed 2026-12-20
 car golfdigest.co.jp  # AdGuard URL Tracking
 cb express.de  # AdGuard URL Tracking
 cb ksta.de  # AdGuard URL Tracking
@@ -585,16 +640,21 @@ click playerok.com  # AdGuard URL Tracking
 click_from rentio.jp  # AdGuard URL Tracking
 click_id 1xlite-12669.pro  # AdGuard URL Tracking
 click_id cancanlah.com  # AdGuard URL Tracking
+click_key etsy.com  # ClearURLs (etsy.com), reviewed 2026-12-20
 click_source instagram.com  # AdGuard URL Tracking
+click_sum etsy.com  # ClearURLs (etsy.com), reviewed 2026-12-20
 clickId allegro.pl  # AdGuard URL Tracking
+clickId allrecipes.com  # ClearURLs (allrecipes.com), reviewed 2026-12-20
 clickid aufast.co  # AdGuard URL Tracking
 clickid iqbroker.com  # AdGuard URL Tracking
 clickId klook.com  # AdGuard URL Tracking
 clickid voyeur-house.tv  # AdGuard URL Tracking
+clickOrigin argos.co.uk  # ClearURLs (argos.co.uk), reviewed 2026-12-20
 clickparams sharepoint.com  # AdGuard URL Tracking
 clickref awin1.com  # AdGuard URL Tracking
 clickref coolblue.nl  # AdGuard URL Tracking
 clickref wise.com  # AdGuard URL Tracking
+clickTrackInfo lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 clickTrackInfo lazada.com.ph  # AdGuard URL Tracking
 clickTrackInfo lazada.vn  # AdGuard URL Tracking
 clid ad.games.dmm.co.jp  # AdGuard URL Tracking
@@ -607,24 +667,34 @@ client_m dvdfab.org  # AdGuard URL Tracking
 client_t dvdfab.org  # AdGuard URL Tracking
 client_ver support.bluestacks.com  # AdGuard URL Tracking
 clientusertype dvdfab.org  # AdGuard URL Tracking
+cm_lm moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
+cm_mmc moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
 cmn_id amc.yandex.ru  # AdGuard URL Tracking
 cmnhd_ref nicoft.io  # AdGuard URL Tracking
 cmnhd_ref nicovideo.jp  # AdGuard URL Tracking
 cmoa cmoa.jp  # AdGuard URL Tracking
 cmoa_pg cmoa.jp  # AdGuard URL Tracking
+CMP theguardian.com  # ClearURLs (theguardian.com), reviewed 2026-12-20
+CMP_ID backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
 cmt coolblue.nl  # AdGuard URL Tracking
 cnac paypal.com  # AdGuard URL Tracking
+cndid newyorker.com  # ClearURLs (newyorker.com), reviewed 2026-12-20
 cnt gelocal.it  # AdGuard URL Tracking
 cnt huffingtonpost.it  # AdGuard URL Tracking
 cnt_transit sp.nicovideo.jp  # AdGuard URL Tracking
 cobrand rd.bizrate.com  # AdGuard URL Tracking
 code approach.yahoo.co.jp  # AdGuard URL Tracking
+collection-tab-name flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
 CollectionId adj.st  # AdGuard URL Tracking
+comment_tracking facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 compact_view reddit.app.link  # AdGuard URL Tracking
 contact_id elgato.com  # AdGuard URL Tracking
+content eonline.com  # ClearURLs (eonline.com), reviewed 2026-12-20
+context_referrer fiverr.com  # ClearURLs (fiverr.com), reviewed 2026-12-20
 context_type fiverr.com  # AdGuard URL Tracking
 cookie zenaps.com  # AdGuard URL Tracking
 cooper sbs.co.kr  # AdGuard URL Tracking
+correlation_id click.redditmail.com  # ClearURLs (reddit), reviewed 2026-12-20
 country support.bluestacks.com  # AdGuard URL Tracking
 courseClaim linkedin.com  # AdGuard URL Tracking
 cp_in sp.nicovideo.jp  # AdGuard URL Tracking
@@ -633,6 +703,8 @@ cp_smn_source adesampa.com.br  # AdGuard URL Tracking
 cp_smn_term adesampa.com.br  # AdGuard URL Tracking
 cplk instagram.com  # AdGuard URL Tracking
 CPNG target.com  # AdGuard URL Tracking
+cpp taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+cpp tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 cpt_c yahoo.co.jp  # AdGuard URL Tracking
 cpt_m yahoo.co.jp  # AdGuard URL Tracking
 cpt_n yahoo.co.jp  # AdGuard URL Tracking
@@ -642,6 +714,7 @@ creative cv-measurement.com  # AdGuard URL Tracking
 creative_id bilibili.com  # AdGuard URL Tracking
 crid teknosa.com  # AdGuard URL Tracking
 crv_id amc.yandex.ru  # AdGuard URL Tracking
+cshid google.com  # ClearURLs (google), reviewed 2026-12-20
 csource bilibili.com  # AdGuard URL Tracking
 ct apple.com  # AdGuard URL Tracking
 ct giphy.com  # AdGuard URL Tracking
@@ -650,6 +723,9 @@ CT sharepoint.com  # AdGuard URL Tracking
 cta deepl.com  # AdGuard URL Tracking
 ctg news.yahoo.co.jp  # AdGuard URL Tracking
 ctid news.golfdigest.co.jp  # AdGuard URL Tracking
+ctx flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
+cuid disq.us  # ClearURLs (disq.us), reviewed 2026-12-20
+cv aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 cv ieagent.jp  # AdGuard URL Tracking
 cvrid decathlon.pl  # AdGuard URL Tracking
 cvrpid decathlon.pl  # AdGuard URL Tracking
@@ -670,7 +746,9 @@ data1 nordvpn.com  # AdGuard URL Tracking
 date news.yahoo.co.jp  # AdGuard URL Tracking
 dc_data fnnews.com  # AdGuard URL Tracking
 dc_data taboolanews.com  # AdGuard URL Tracking
+dcr google.com  # ClearURLs (google), reviewed 2026-12-20
 DCSext.recom americanas.com.br  # AdGuard URL Tracking
+ddw wkorea.com  # ClearURLs (wkorea.com), reviewed 2026-12-20
 de_utm_source eplus.by  # AdGuard URL Tracking
 deep_link_value getir.com  # AdGuard URL Tracking
 deferredFl deezer.com  # AdGuard URL Tracking
@@ -679,8 +757,10 @@ device target.com  # AdGuard URL Tracking
 device_type rakumachi.jp  # AdGuard URL Tracking
 devicetype mp.weixin.qq.com  # AdGuard URL Tracking
 DFA target.com  # AdGuard URL Tracking
+di vitamix.com  # ClearURLs (vitamix.com), reviewed 2026-12-20
 dicbo petbook.de  # AdGuard URL Tracking
 did fnnews.com  # AdGuard URL Tracking
+dl vitamix.com  # ClearURLs (vitamix.com), reviewed 2026-12-20
 dlrf instagram.com  # AdGuard URL Tracking
 dlsi open.spotify.com  # AdGuard URL Tracking
 dmai frontier-direct.jp  # AdGuard URL Tracking
@@ -690,13 +770,46 @@ dMid rd.bizrate.com  # AdGuard URL Tracking
 dmmref dmm.co.jp  # AdGuard URL Tracking
 dmmref dmm.com  # AdGuard URL Tracking
 dnt reddit.app.link  # AdGuard URL Tracking
+dop_ab_variant aktualne.cz  # ClearURLs (aktualne.cz), reviewed 2026-12-20
+dop_ab_variant faei.cz  # ClearURLs (faei.cz), reviewed 2026-12-20
+dop_ab_variant iprima.cz  # ClearURLs (iprima.cz), reviewed 2026-12-20
+dop_ab_variant nova.cz  # ClearURLs (nova.cz), reviewed 2026-12-20
+dop_ab_variant novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
+dop_ab_variant respekt.cz  # ClearURLs (respekt.cz), reviewed 2026-12-20
+dop_ab_variant seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
+dop_id aktualne.cz  # ClearURLs (aktualne.cz), reviewed 2026-12-20
+dop_id faei.cz  # ClearURLs (faei.cz), reviewed 2026-12-20
+dop_id iprima.cz  # ClearURLs (iprima.cz), reviewed 2026-12-20
+dop_id nova.cz  # ClearURLs (nova.cz), reviewed 2026-12-20
+dop_id novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
+dop_id respekt.cz  # ClearURLs (respekt.cz), reviewed 2026-12-20
+dop_id seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
+dop_req_id aktualne.cz  # ClearURLs (aktualne.cz), reviewed 2026-12-20
+dop_req_id faei.cz  # ClearURLs (faei.cz), reviewed 2026-12-20
+dop_req_id iprima.cz  # ClearURLs (iprima.cz), reviewed 2026-12-20
+dop_req_id nova.cz  # ClearURLs (nova.cz), reviewed 2026-12-20
+dop_req_id novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
+dop_req_id respekt.cz  # ClearURLs (respekt.cz), reviewed 2026-12-20
+dop_req_id seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
+dop_source_zone_name aktualne.cz  # ClearURLs (aktualne.cz), reviewed 2026-12-20
+dop_source_zone_name faei.cz  # ClearURLs (faei.cz), reviewed 2026-12-20
+dop_source_zone_name iprima.cz  # ClearURLs (iprima.cz), reviewed 2026-12-20
+dop_source_zone_name nova.cz  # ClearURLs (nova.cz), reviewed 2026-12-20
+dop_source_zone_name novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
+dop_source_zone_name respekt.cz  # ClearURLs (respekt.cz), reviewed 2026-12-20
+dop_source_zone_name seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
+dp aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 dpid livesex.com  # AdGuard URL Tracking
+dr_tracker autoplus.fr  # ClearURLs (autoplus.fr), reviewed 2026-12-20
+ds_ch wkorea.com  # ClearURLs (wkorea.com), reviewed 2026-12-20
 ds_s_kwgid clickserve.dartsearch.net  # AdGuard URL Tracking
 dsp_click_id tinkoff.ru  # AdGuard URL Tracking
 dt_dapp 163.com  # AdGuard URL Tracking
 dt_dapp douban.com  # AdGuard URL Tracking
+dt_dapp weibo.com  # ClearURLs (weibo), reviewed 2026-12-20
 dt_id lancasterarchery.com  # AdGuard URL Tracking
 dt_platform douban.com  # AdGuard URL Tracking
+dti facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 dtm_user_id marriott.com  # AdGuard URL Tracking
 dtp techbook.de  # AdGuard URL Tracking
 dv news.yahoo.co.jp  # AdGuard URL Tracking
@@ -706,15 +819,23 @@ e9s rumble.com  # AdGuard URL Tracking
 ea_med theepochtimes.com  # AdGuard URL Tracking
 ea_src theepochtimes.com  # AdGuard URL Tracking
 eccid p-bandai.com  # AdGuard URL Tracking
+ecid deeplearning.ai  # ClearURLs (deeplearning.ai), reviewed 2026-12-20
 ecid michaelkors.global  # AdGuard URL Tracking
+ecp healio.com  # ClearURLs (healio.com), reviewed 2026-12-20
 ectag p-bandai.com  # AdGuard URL Tracking
 ecuid p-bandai.com  # AdGuard URL Tracking
 efr_campaign easyfundraising.org.uk  # AdGuard URL Tracking
 efr_medium easyfundraising.org.uk  # AdGuard URL Tracking
 efr_source easyfundraising.org.uk  # AdGuard URL Tracking
 ei msn.com  # AdGuard URL Tracking
+eid facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 email checklink.mail.ru  # AdGuard URL Tracking
+email dailycodingproblem.com  # ClearURLs (dailycodingproblem.com), reviewed 2026-12-20
 email support.bluestacks.com  # AdGuard URL Tracking
+email_referrer norml.org  # ClearURLs (norml.org), reviewed 2026-12-20
+email_source github.com  # ClearURLs (github.com), reviewed 2026-12-20
+email_subject norml.org  # ClearURLs (norml.org), reviewed 2026-12-20
+email_token github.com  # ClearURLs (github.com), reviewed 2026-12-20
 embed_source tiktok.com  # AdGuard URL Tracking
 embeds_referring_euri youtube-nocookie.com  # AdGuard URL Tracking
 embeds_referring_euri youtube.com  # AdGuard URL Tracking
@@ -730,8 +851,12 @@ entry_point reddit.com  # AdGuard URL Tracking
 entryPoint plus.fifa.com  # AdGuard URL Tracking
 epi microsoft.com  # AdGuard URL Tracking
 epi xbox.com  # AdGuard URL Tracking
+epic_affiliate epicgames.com  # ClearURLs (epicgames.com), reviewed 2026-12-20
+epic_gameId epicgames.com  # ClearURLs (epicgames.com), reviewed 2026-12-20
 erl ejje.weblio.jp  # AdGuard URL Tracking
 es lenta.ru  # AdGuard URL Tracking
+esrc google.com  # ClearURLs (google), reviewed 2026-12-20
+esrc newyorker.com  # ClearURLs (newyorker.com), reviewed 2026-12-20
 etcc_cmp marketing.net.idealo-partner.com  # AdGuard URL Tracking
 etcc_cmp www.hitseller.de  # AdGuard URL Tracking
 etcc_med marketing.net.idealo-partner.com  # AdGuard URL Tracking
@@ -745,7 +870,9 @@ ex_id newsdig.tbs.co.jp  # AdGuard URL Tracking
 ex_position newsdig.tbs.co.jp  # AdGuard URL Tracking
 exchange tradingview.com  # AdGuard URL Tracking
 exln instagram.com  # AdGuard URL Tracking
+exp hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 exportkey mp.weixin.qq.com  # AdGuard URL Tracking
+exSource xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 ext revolut.com  # AdGuard URL Tracking
 ext_m mainichikirei.jp  # AdGuard URL Tracking
 ext_m mantan-web.jp  # AdGuard URL Tracking
@@ -757,8 +884,10 @@ extra_params douyin.com  # AdGuard URL Tracking
 f fukuishimbun.co.jp  # AdGuard URL Tracking
 f_url sportschosun.com  # AdGuard URL Tracking
 fb_asc coloso.co.kr  # AdGuard URL Tracking
+fbs google.com  # ClearURLs (google), reviewed 2026-12-20
 fd_bridge_id irisplaza.co.jp  # AdGuard URL Tracking
 feature musescore.com  # AdGuard URL Tracking
+federated_search_id airbnb.com  # ClearURLs (airbnb), reviewed 2026-12-20
 feed_id iguru.gr  # AdGuard URL Tracking
 filtered_price fiverr.com  # AdGuard URL Tracking
 flow realtor.com  # AdGuard URL Tracking
@@ -766,6 +895,7 @@ flowpath_page_no qoo10.jp  # AdGuard URL Tracking
 flowpath_page_value qoo10.jp  # AdGuard URL Tracking
 FM allabout.co.jp  # AdGuard URL Tracking
 fm doda.jp  # AdGuard URL Tracking
+fm flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
 fm topics.smt.docomo.ne.jp  # AdGuard URL Tracking
 fm weathernews.jp  # AdGuard URL Tracking
 fm_topics_id topics.smt.docomo.ne.jp  # AdGuard URL Tracking
@@ -796,6 +926,7 @@ from claude.ai  # AdGuard URL Tracking
 from cloud.baidu.com  # AdGuard URL Tracking
 from column.sp.baseball.findfriends.jp  # AdGuard URL Tracking
 from dic.nicovideo.jp  # AdGuard URL Tracking
+from diepresse.com  # ClearURLs (diepresse.com), reviewed 2026-12-20
 from dietpartner.jp  # AdGuard URL Tracking
 from doda.jp  # AdGuard URL Tracking
 from dojin-navi.com  # AdGuard URL Tracking
@@ -815,6 +946,7 @@ from hotosena.com  # AdGuard URL Tracking
 from jetbrains.com  # AdGuard URL Tracking
 from jprime.jp  # AdGuard URL Tracking
 from kyujin.navitime.co.jp  # AdGuard URL Tracking
+from lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 from lidea.today  # AdGuard URL Tracking
 from m24.ru  # AdGuard URL Tracking
 from marketplace.navitime.co.jp  # AdGuard URL Tracking
@@ -837,6 +969,7 @@ from speedtest.ru  # AdGuard URL Tracking
 from tingfm.com  # AdGuard URL Tracking
 from vedomosti.ru  # AdGuard URL Tracking
 from walmart.com  # AdGuard URL Tracking
+from wps.com  # ClearURLs (wps.com), reviewed 2026-12-20
 from xhamster.com  # AdGuard URL Tracking
 from yomiuri.co.jp  # AdGuard URL Tracking
 from you.163.com  # AdGuard URL Tracking
@@ -845,16 +978,22 @@ from_button_waterfall_knb igromania.ru  # AdGuard URL Tracking
 from_country shein.co.uk  # AdGuard URL Tracking
 from_country shein.com  # AdGuard URL Tracking
 from_ext similarweb.com  # AdGuard URL Tracking
+from_search goodreads.com  # ClearURLs (goodreads.com), reviewed 2026-12-20
 from_share temu.com  # AdGuard URL Tracking
 from_sku ozon.ru  # AdGuard URL Tracking
+from_source bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 from_source search.bilibili.com  # AdGuard URL Tracking
 from_spm_id bilibili.com  # AdGuard URL Tracking
 from_spmid bilibili.com  # AdGuard URL Tracking
+from_srp goodreads.com  # ClearURLs (goodreads.com), reviewed 2026-12-20
 from_srv map.yahoo.co.jp  # AdGuard URL Tracking
 from_url ozon.ru  # AdGuard URL Tracking
 fromReminder homedepot.com  # AdGuard URL Tracking
 frtype search.yahoo.co.jp  # AdGuard URL Tracking
+ftentidentifier facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 ftid hepsiburada.com  # AdGuard URL Tracking
+funnel fiverr.com  # ClearURLs (fiverr.com), reviewed 2026-12-20
+funnelUUID quizlet.com  # ClearURLs (quizlet), reviewed 2026-12-20
 g_ccy temu.com  # AdGuard URL Tracking
 g_clk cinematoday.jp  # AdGuard URL Tracking
 g_lg temu.com  # AdGuard URL Tracking
@@ -865,22 +1004,28 @@ gacd dell.com  # AdGuard URL Tracking
 gen toomics.com  # AdGuard URL Tracking
 geoip_country reddit.app.link  # AdGuard URL Tracking
 glid nesine.com  # AdGuard URL Tracking
+gps-id aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
+grpos hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 gspk fastmail.com  # AdGuard URL Tracking
 gsxid fastmail.com  # AdGuard URL Tracking
 gtmPos e-himart.co.kr  # AdGuard URL Tracking
 guid support.bluestacks.com  # AdGuard URL Tracking
 guid web.vstat.info  # AdGuard URL Tracking
+h boredpanda.com  # ClearURLs (boredpanda.com), reviewed 2026-12-20
 h trib.al  # AdGuard URL Tracking
 hhtmFrom hh.ru  # AdGuard URL Tracking
 hmb_campaign humblebundle.com  # AdGuard URL Tracking
 hmb_medium humblebundle.com  # AdGuard URL Tracking
 hmb_source humblebundle.com  # AdGuard URL Tracking
 host languagetool.org  # AdGuard URL Tracking
+hpid flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
+i-would-rather-use-firefox google.com  # ClearURLs (google), reviewed 2026-12-20
 i3_ord dmm.co.jp  # AdGuard URL Tracking
 i3_ord dmm.com  # AdGuard URL Tracking
 i3_ref dmm.co.jp  # AdGuard URL Tracking
 i3_ref dmm.com  # AdGuard URL Tracking
 i_cid nikkei.co.jp  # AdGuard URL Tracking
+i_cid nikkei.com  # ClearURLs (nikkei), reviewed 2026-12-20
 i_cid nikkeibp.co.jp  # AdGuard URL Tracking
 iasid item.rakuten.co.jp  # AdGuard URL Tracking
 ic_campaignid instacart.com  # AdGuard URL Tracking
@@ -889,6 +1034,7 @@ ici shein.co.uk  # AdGuard URL Tracking
 ici shein.com  # AdGuard URL Tracking
 icm promote.betcity.ru  # AdGuard URL Tracking
 icmp ho-mobile.it  # AdGuard URL Tracking
+ictx google.com  # ClearURLs (google), reviewed 2026-12-20
 id camsoda.com  # AdGuard URL Tracking
 id go.redirectingat.com  # AdGuard URL Tracking
 id m.weathercn.com  # AdGuard URL Tracking
@@ -905,7 +1051,10 @@ idealoid www.hitseller.de  # AdGuard URL Tracking
 idealoid www.technikdirekt.de  # AdGuard URL Tracking
 identifier adj.st  # AdGuard URL Tracking
 Identifier cht.com.tw  # AdGuard URL Tracking
+identityID realtor.com  # ClearURLs (realtor.com), reviewed 2026-12-20
+idprob autoplus.fr  # ClearURLs (autoplus.fr), reviewed 2026-12-20
 ig_rid instagram.com  # AdGuard URL Tracking
+ignoreEngage xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 igsi instagram.com  # AdGuard URL Tracking
 iid flipkart.com  # AdGuard URL Tracking
 iid time.com  # AdGuard URL Tracking
@@ -916,8 +1065,11 @@ imp_id fiverr.com  # AdGuard URL Tracking
 impact_ad_id carwow.de  # AdGuard URL Tracking
 impact_click_id carwow.de  # AdGuard URL Tracking
 impact_product_sku carwow.de  # AdGuard URL Tracking
+impid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+impid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 impression_id nytimes.com  # AdGuard URL Tracking
 impressionId dmkt-sp.jp  # AdGuard URL Tracking
+impsrc lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 in bg-mania.jp  # AdGuard URL Tracking
 in j-cast.com  # AdGuard URL Tracking
 in_id mootoon.co.kr  # AdGuard URL Tracking
@@ -930,6 +1082,10 @@ input yna.co.kr  # AdGuard URL Tracking
 install_callback app.adjust.com  # AdGuard URL Tracking
 install_id support.bluestacks.com  # AdGuard URL Tracking
 int_id askul.co.jp  # AdGuard URL Tracking
+INT_ID backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
+intcid wired.com  # ClearURLs (wired.com), reviewed 2026-12-20
+internal teletrader.com  # ClearURLs (teletrader.com), reviewed 2026-12-20
+internalSource allrecipes.com  # ClearURLs (allrecipes.com), reviewed 2026-12-20
 intpr 7net.omni7.jp  # AdGuard URL Tracking
 intpr2 7net.omni7.jp  # AdGuard URL Tracking
 invite medal.tv  # AdGuard URL Tracking
@@ -937,22 +1093,32 @@ invoker newspicks.com  # AdGuard URL Tracking
 ip cyber-ad01.cc  # AdGuard URL Tracking
 ip_address app.adjust.com  # AdGuard URL Tracking
 iref asahi.com  # AdGuard URL Tracking
+iref zoho.com  # ClearURLs (zoho.com), reviewed 2026-12-20
 is_retargeting getir.com  # AdGuard URL Tracking
+is_room_feed live.bilibili.com  # ClearURLs (live.bilibili.com), reviewed 2026-12-20
+is_story_h5 bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 isFreemail zapiska.substack.com  # AdGuard URL Tracking
 ismcid lululemon.com.hk  # AdGuard URL Tracking
+istBid argos.co.uk  # ClearURLs (argos.co.uk), reviewed 2026-12-20
+istCompanyId argos.co.uk  # ClearURLs (argos.co.uk), reviewed 2026-12-20
+istFeedId argos.co.uk  # ClearURLs (argos.co.uk), reviewed 2026-12-20
+istItemId argos.co.uk  # ClearURLs (argos.co.uk), reviewed 2026-12-20
 isUser politica.com.ua  # AdGuard URL Tracking
 itid washingtonpost.com  # AdGuard URL Tracking
 ito dailymail.co.uk  # AdGuard URL Tracking
 ito dailymail.com  # AdGuard URL Tracking
+ito metro.co.uk  # ClearURLs (metro.co.uk), reviewed 2026-12-20
 itscg music.apple.com  # AdGuard URL Tracking
 itscg tv.apple.com  # AdGuard URL Tracking
 itsct music.apple.com  # AdGuard URL Tracking
 itsct tv.apple.com  # AdGuard URL Tracking
+iv_ backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
 jd fnnews.com  # AdGuard URL Tracking
 jsClck e-himart.co.kr  # AdGuard URL Tracking
 jso nvidia.com  # AdGuard URL Tracking
 jumpReferrer livesex.com  # AdGuard URL Tracking
 jumpsource loan.fairstone.ca  # AdGuard URL Tracking
+k_clickid backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
 kamigame_source kamigame.jp  # AdGuard URL Tracking
 karea mall.kinarino.jp  # AdGuard URL Tracking
 kaynak erkekadam.org  # AdGuard URL Tracking
@@ -984,6 +1150,8 @@ lid kakaku.com  # AdGuard URL Tracking
 LID target.com  # AdGuard URL Tracking
 link_contentid trendyol.com  # AdGuard URL Tracking
 link_id elgato.com  # AdGuard URL Tracking
+link_id gog.com  # ClearURLs (gog.com), reviewed 2026-12-20
+link_id norml.org  # ClearURLs (norml.org), reviewed 2026-12-20
 link_ref paypal.com  # AdGuard URL Tracking
 link_userID trendyol.com  # AdGuard URL Tracking
 linked_creative_id bilibili.com  # AdGuard URL Tracking
@@ -992,7 +1160,9 @@ linkId fantasygf.ai  # AdGuard URL Tracking
 linkID humblebundle.com  # AdGuard URL Tracking
 linkId peepshow.com  # AdGuard URL Tracking
 LNM target.com  # AdGuard URL Tracking
+loc bestbuy.com  # ClearURLs (bestbuy.com), reviewed 2026-12-20
 location target.com  # AdGuard URL Tracking
+log billiger.de  # ClearURLs (billiger.de), reviewed 2026-12-20
 Log happymail.co.jp  # AdGuard URL Tracking
 login faphouse.com  # AdGuard URL Tracking
 login-new perplexity.ai  # AdGuard URL Tracking
@@ -1003,9 +1173,14 @@ loginuin urlshare.cn  # AdGuard URL Tracking
 lp_fol cmoa.jp  # AdGuard URL Tracking
 lplid shareasale-analytics.com  # AdGuard URL Tracking
 lptag link.coupang.com  # AdGuard URL Tracking
+ls_ref facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 lsadname2 ladysavings.com  # AdGuard URL Tracking
 lsed ladysavings.com  # AdGuard URL Tracking
+lygClk taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+lygClk tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 m jiji.com  # AdGuard URL Tracking
+m_bt healio.com  # ClearURLs (healio.com), reviewed 2026-12-20
+mall_affr aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 mall_cid ana.co.jp  # AdGuard URL Tracking
 mallCode shein.co.uk  # AdGuard URL Tracking
 mallCode shein.com  # AdGuard URL Tracking
@@ -1013,6 +1188,7 @@ manager skyeng.ru  # AdGuard URL Tracking
 manager skysmart.ru  # AdGuard URL Tracking
 marketing-visitor-id ubereats.com  # AdGuard URL Tracking
 matomo languagetool.org  # AdGuard URL Tracking
+mbid newyorker.com  # ClearURLs (newyorker.com), reviewed 2026-12-20
 mbid wired.co.uk  # AdGuard URL Tracking
 mbid wired.com  # AdGuard URL Tracking
 mc web.de  # AdGuard URL Tracking
@@ -1028,10 +1204,13 @@ media_source dls.igg.com  # AdGuard URL Tracking
 medium auto.de  # AdGuard URL Tracking
 medium cnet.com  # AdGuard URL Tracking
 medium cybernews.com  # AdGuard URL Tracking
+medium eonline.com  # ClearURLs (eonline.com), reviewed 2026-12-20
 medium moffme.com  # AdGuard URL Tracking
+MER backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
 meta_redirectid onetwotrip.com  # AdGuard URL Tracking
 method peacocktv.com  # AdGuard URL Tracking
 mid news.yahoo.co.jp  # AdGuard URL Tracking
+MID realtor.com  # ClearURLs (realtor.com), reviewed 2026-12-20
 mini_signature html5.gamedistribution.com  # AdGuard URL Tracking
 mks_referer_event game.hiroba.dpoint.docomo.ne.jp  # AdGuard URL Tracking
 mkttid lazada.com.ph  # AdGuard URL Tracking
@@ -1039,6 +1218,7 @@ mkttid lazada.vn  # AdGuard URL Tracking
 mod marketwatch.com  # AdGuard URL Tracking
 mod wsj.com  # AdGuard URL Tracking
 modelId stripchat.com  # AdGuard URL Tracking
+mp lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 mp_api_as3_url html5.gamedistribution.com  # AdGuard URL Tracking
 mp_api_as3_url_bck html5.gamedistribution.com  # AdGuard URL Tracking
 mp_api_id html5.gamedistribution.com  # AdGuard URL Tracking
@@ -1060,6 +1240,7 @@ mp_site_name html5.gamedistribution.com  # AdGuard URL Tracking
 mp_site_url html5.gamedistribution.com  # AdGuard URL Tracking
 mp_timezone html5.gamedistribution.com  # AdGuard URL Tracking
 mp_view_type html5.gamedistribution.com  # AdGuard URL Tracking
+mpid bestbuy.com  # ClearURLs (bestbuy.com), reviewed 2026-12-20
 mpid www.bestbuy.com  # AdGuard URL Tracking
 mpl minfin.com.ua  # AdGuard URL Tracking
 mpr minfin.com.ua  # AdGuard URL Tracking
@@ -1069,8 +1250,10 @@ mrfcid elcomercio.es  # AdGuard URL Tracking
 mrk_rec temu.com  # AdGuard URL Tracking
 ms_rnd livesex.com  # AdGuard URL Tracking
 msktc www.lidl.de  # AdGuard URL Tracking
+msource bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 MWID travelist.pl  # AdGuard URL Tracking
 n_cid nikkei.co.jp  # AdGuard URL Tracking
+n_cid nikkei.com  # ClearURLs (nikkei), reviewed 2026-12-20
 n_tw nikkei.com  # AdGuard URL Tracking
 NaPm msearch.shopping.naver.com  # AdGuard URL Tracking
 NaPm search.shopping.naver.com  # AdGuard URL Tracking
@@ -1078,6 +1261,7 @@ native_mode bilibili.com  # AdGuard URL Tracking
 nats darkroomvr.com  # AdGuard URL Tracking
 naver dt.co.kr  # AdGuard URL Tracking
 navigationServiceUrl immobilienscout24.de  # AdGuard URL Tracking
+nb tweakers.net  # ClearURLs (tweakers), reviewed 2026-12-20
 nclid microsoft.com  # AdGuard URL Tracking
 ncmp nordot.app  # AdGuard URL Tracking
 ndid instagram.com  # AdGuard URL Tracking
@@ -1091,6 +1275,9 @@ nid scoopzapp.com  # AdGuard URL Tracking
 nid sponichi.co.jp  # AdGuard URL Tracking
 nm_origem americanas.com.br  # AdGuard URL Tracking
 nm_ranking_rec americanas.com.br  # AdGuard URL Tracking
+nnc flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
+npc bigfishgames.com  # ClearURLs (bigfishgames.com), reviewed 2026-12-20
+npi bigfishgames.com  # ClearURLs (bigfishgames.com), reviewed 2026-12-20
 ns_campaign bbc.co.uk  # AdGuard URL Tracking
 ns_campaign bbc.com  # AdGuard URL Tracking
 ns_campaign dailymail.co.uk  # AdGuard URL Tracking
@@ -1113,6 +1300,11 @@ oai asahi.com  # AdGuard URL Tracking
 obem adorama.com  # AdGuard URL Tracking
 obem lenovo.com  # AdGuard URL Tracking
 obrf instagram.com  # AdGuard URL Tracking
+ocid bbc.co.uk  # AdGuard URL Tracking, reviewed 2026-12-20
+ocid bbc.com  # AdGuard URL Tracking, reviewed 2026-12-20
+ocid microsoft.com  # AdGuard URL Tracking, reviewed 2026-12-20
+ocid msn.com  # ClearURLs (msn), reviewed 2026-12-20
+ocid office.com  # AdGuard URL Tracking, reviewed 2026-12-20
 octid p-bandai.com  # AdGuard URL Tracking
 oem support.bluestacks.com  # AdGuard URL Tracking
 offer_id get.surfshark.net  # AdGuard URL Tracking
@@ -1127,11 +1319,13 @@ oref defenseone.com  # AdGuard URL Tracking
 oref govexec.com  # AdGuard URL Tracking
 oref nextgov.com  # AdGuard URL Tracking
 oref route-fifty.com  # AdGuard URL Tracking
+organic_search_click etsy.com  # ClearURLs (etsy.com), reviewed 2026-12-20
 orig_ref peacocktv.com  # AdGuard URL Tracking
 origin deezer.com  # AdGuard URL Tracking
 origin duck.ai  # AdGuard URL Tracking
 origin duckduckgo.com  # AdGuard URL Tracking
 origin shopping.web.de  # AdGuard URL Tracking
+origin yle.fi  # ClearURLs (yle.fi), reviewed 2026-12-20
 origin_referer ozon.ru  # AdGuard URL Tracking
 origin_referral_type fnnews.com  # AdGuard URL Tracking
 original_referer linkedin.com  # AdGuard URL Tracking
@@ -1148,6 +1342,8 @@ p_n cyber.sports.ru  # AdGuard URL Tracking
 p_s rtrp.jp  # AdGuard URL Tracking
 p_source m.weathercn.com  # AdGuard URL Tracking
 p_type m.weathercn.com  # AdGuard URL Tracking
+pa lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
+padding facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 Page metlife.co.jp  # AdGuard URL Tracking
 page paypal.com  # AdGuard URL Tracking
 page_from movieboxonline.net  # AdGuard URL Tracking
@@ -1156,7 +1352,9 @@ pageviewCount pravda.com.ua  # AdGuard URL Tracking
 par cnbc.com  # AdGuard URL Tracking
 par weather.com  # AdGuard URL Tracking
 parent_perf_id duckduckgo.com  # AdGuard URL Tracking
+partner humblebundle.com  # ClearURLs (humblebundle.com), reviewed 2026-12-20
 partner m.weathercn.com  # AdGuard URL Tracking
+partner ozon.ru  # ClearURLs (ozon.ru), reviewed 2026-12-20
 partner www.alternate.de  # AdGuard URL Tracking
 partner_extra ostrovok.ru  # AdGuard URL Tracking
 partner_id fon.bet  # AdGuard URL Tracking
@@ -1169,8 +1367,10 @@ partnerizecampaignID wise.com  # AdGuard URL Tracking
 path gu-global.com  # AdGuard URL Tracking
 pathway careerindex.jp  # AdGuard URL Tracking
 pb 1xlite-12669.pro  # AdGuard URL Tracking
+pc bigfishgames.com  # ClearURLs (bigfishgames.com), reviewed 2026-12-20
 pc msn.com  # AdGuard URL Tracking
 pc_yjweb bangumi.org  # AdGuard URL Tracking
+pcampaignid google.com  # ClearURLs (google), reviewed 2026-12-20
 pcampaignid play.google.com  # AdGuard URL Tracking
 pckg_id fiverr.com  # AdGuard URL Tracking
 pcpid windscribe.com  # AdGuard URL Tracking
@@ -1208,21 +1408,29 @@ pid nikke-jp.com  # AdGuard URL Tracking
 pid nikke.onelink.me  # AdGuard URL Tracking
 pid qcplay.co.jp  # AdGuard URL Tracking
 pid toomics.com  # AdGuard URL Tracking
+pid_pvid lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 pl mioga.de  # AdGuard URL Tracking
 place booster.osnova.io  # AdGuard URL Tracking
 place natalie.mu  # AdGuard URL Tracking
 placement smartnews.com  # AdGuard URL Tracking
+plat_id bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 plateform urlshare.cn  # AdGuard URL Tracking
 platform elgato.com  # AdGuard URL Tracking
 playeranalytics player.theplatform.com  # AdGuard URL Tracking
 plid teknosa.com  # AdGuard URL Tracking
+plim hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 plink sbs.co.kr  # AdGuard URL Tracking
 pos fiverr.com  # AdGuard URL Tracking
+pos lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 post_fullname reddit.com  # AdGuard URL Tracking
 post_id zapiska.substack.com  # AdGuard URL Tracking
 post_index reddit.com  # AdGuard URL Tracking
+PostType gamespot.com  # ClearURLs (gamespot.com), reviewed 2026-12-20
 pp gog.com  # AdGuard URL Tracking
+pp youtu.be  # ClearURLs (youtube), reviewed 2026-12-20
 ppid paypal.com  # AdGuard URL Tracking
+ppn flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
+ppt flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
 pr vpnpay.io  # AdGuard URL Tracking
 pr-campaign korona.ru  # AdGuard URL Tracking
 pr-medium korona.ru  # AdGuard URL Tracking
@@ -1233,6 +1441,7 @@ pr_rec_pid shop.hololivepro.com  # AdGuard URL Tracking
 pr_ref_pid shop.hololivepro.com  # AdGuard URL Tracking
 pr_seq shop.hololivepro.com  # AdGuard URL Tracking
 prelink hatarako.net  # AdGuard URL Tracking
+preview_pb tiktok.com  # ClearURLs (tiktok.com), reviewed 2026-12-20
 previous_page douyin.com  # AdGuard URL Tracking
 priority loan.fairstone.ca  # AdGuard URL Tracking
 product skyeng.ru  # AdGuard URL Tracking
@@ -1248,6 +1457,7 @@ proxyReferer blog.naver.com  # AdGuard URL Tracking
 ps_partner_key fastmail.com  # AdGuard URL Tracking
 ps_xid fastmail.com  # AdGuard URL Tracking
 pscd fastmail.com  # AdGuard URL Tracking
+psf_variant change.org  # ClearURLs (change.org), reviewed 2026-12-20
 psid livesex.com  # AdGuard URL Tracking
 psln instagram.com  # AdGuard URL Tracking
 psprogram livesex.com  # AdGuard URL Tracking
@@ -1255,20 +1465,29 @@ pstool livesex.com  # AdGuard URL Tracking
 pt adj.st  # AdGuard URL Tracking
 pt apple.com  # AdGuard URL Tracking
 ptag v.youku.com  # AdGuard URL Tracking
+ptl hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 ptl taobao.com  # AdGuard URL Tracking
 publication_id zapiska.substack.com  # AdGuard URL Tracking
 publish_id shopee.co.id  # AdGuard URL Tracking
 publish_id shopee.co.th  # AdGuard URL Tracking
+publish_id shopee.com  # ClearURLs (shopee), reviewed 2026-12-20
 publish_id shopee.ph  # AdGuard URL Tracking
 pv accounts.adblockplus.org  # AdGuard URL Tracking
 pv slickdeals.net  # AdGuard URL Tracking
+pvid lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
+pvid sohu.com  # ClearURLs (sohu), reviewed 2026-12-20
+pvid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+pvid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 pvid wq.jd.com  # AdGuard URL Tracking
 pwsvid flipkart.com  # AdGuard URL Tracking
+qH flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
+qid goodreads.com  # ClearURLs (goodreads.com), reviewed 2026-12-20
 r 1xlite-12669.pro  # AdGuard URL Tracking
 r zapiska.substack.com  # AdGuard URL Tracking
 r_area iqiyi.com  # AdGuard URL Tracking
 ra nicovideo.jp  # AdGuard URL Tracking
 ranEAID microsoft.com  # AdGuard URL Tracking
+rank goodreads.com  # ClearURLs (goodreads.com), reviewed 2026-12-20
 rankinghour shimotsuke.co.jp  # AdGuard URL Tracking
 ranSiteID microsoft.com  # AdGuard URL Tracking
 rbtc mediamarkt.com.tr  # AdGuard URL Tracking
@@ -1276,21 +1495,29 @@ rct chunichi.co.jp  # AdGuard URL Tracking
 rct nishispo.nishinippon.co.jp  # AdGuard URL Tracking
 rct tokyo-np.co.jp  # AdGuard URL Tracking
 rd nicovideo.jp  # AdGuard URL Tracking
+rdc facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 rdc_visitor_id realtor.com  # AdGuard URL Tracking
+rdr facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 rdr_refr surfshark.com  # AdGuard URL Tracking
+rdt click.redditmail.com  # ClearURLs (reddit), reviewed 2026-12-20
 realDomain fikfapcams.com  # AdGuard URL Tracking
 realDomain stripchat.com  # AdGuard URL Tracking
 recArea iqiyi.com  # AdGuard URL Tracking
 recId meetup.com  # AdGuard URL Tracking
+reco_id allegro.pl  # ClearURLs (allegro.pl), reviewed 2026-12-20
 recom vk.com  # AdGuard URL Tracking
 recom vk.ru  # AdGuard URL Tracking
 recommendID doda.jp  # AdGuard URL Tracking
 recruited_by_id change.org  # AdGuard URL Tracking
 recruiter change.org  # AdGuard URL Tracking
 recSource meetup.com  # AdGuard URL Tracking
+redircnt ya.ru  # ClearURLs (yandex), reviewed 2026-12-20
 redirect_source firefox.com  # AdGuard URL Tracking
+redirect_source mozilla.org  # ClearURLs (mozilla.org), reviewed 2026-12-20
 redirected vercel.com  # AdGuard URL Tracking
+redirectedFrom academic.oup.com  # ClearURLs (academic.oup.com), reviewed 2026-12-20
 ref 2chblog.jp  # AdGuard URL Tracking
+ref 9gag.com  # ClearURLs (9gag.com), reviewed 2026-12-20
 ref account.proton.me  # AdGuard URL Tracking
 ref aeza.net  # AdGuard URL Tracking
 ref ai-porn.ai  # AdGuard URL Tracking
@@ -1325,6 +1552,7 @@ ref gamesplanet.com  # AdGuard URL Tracking
 ref gelocal.it  # AdGuard URL Tracking
 ref getidol.com  # AdGuard URL Tracking
 ref gillian-guide.github.io  # AdGuard URL Tracking
+ref giphy.com  # ClearURLs (giphy.com), reviewed 2026-12-20
 ref goodreads.com  # AdGuard URL Tracking
 ref gotanynudes.com  # AdGuard URL Tracking
 ref gptgirlfriend.online  # AdGuard URL Tracking
@@ -1351,6 +1579,7 @@ ref nicovideo.jp  # AdGuard URL Tracking
 ref nikkei.com  # AdGuard URL Tracking
 ref olybet.lv  # AdGuard URL Tracking
 ref protonvpn.com  # AdGuard URL Tracking
+ref readdc.com  # ClearURLs (readdc.com), reviewed 2026-12-20
 ref record.pt  # AdGuard URL Tracking
 ref rephrasy.ai  # AdGuard URL Tracking
 ref resourify.com  # AdGuard URL Tracking
@@ -1374,18 +1603,24 @@ ref video.laxd.com  # AdGuard URL Tracking
 ref weareholy.com  # AdGuard URL Tracking
 ref www.hcaptcha.com  # AdGuard URL Tracking
 ref yomiuri.co.jp  # AdGuard URL Tracking
+ref_ imdb.com  # ClearURLs (imdb.com), reviewed 2026-12-20
+ref_campaign click.redditmail.com  # ClearURLs (reddit), reviewed 2026-12-20
 ref_cd oricon.co.jp  # AdGuard URL Tracking
 ref_code bunjang.co.kr  # AdGuard URL Tracking
 ref_content bunjang.co.kr  # AdGuard URL Tracking
+ref_ctx_id fiverr.com  # ClearURLs (fiverr.com), reviewed 2026-12-20
 ref_kind coconala.com  # AdGuard URL Tracking
 ref_no coconala.com  # AdGuard URL Tracking
 ref_page theathletic.com  # AdGuard URL Tracking
+ref_source click.redditmail.com  # ClearURLs (reddit), reviewed 2026-12-20
 ref_t newspicks.com  # AdGuard URL Tracking
 ref_type backit.me  # AdGuard URL Tracking
 ref_type epn.bz  # AdGuard URL Tracking
 refcode ck12.org  # AdGuard URL Tracking
 refcode promote.betcity.ru  # AdGuard URL Tracking
 refer tiktok.com  # AdGuard URL Tracking
+refer_from bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+refer_method kahoot.it  # ClearURLs (kahoot.it), reviewed 2026-12-20
 refer_page_el_sn temu.com  # AdGuard URL Tracking
 refer_page_id temu.com  # AdGuard URL Tracking
 refer_page_name temu.com  # AdGuard URL Tracking
@@ -1403,7 +1638,9 @@ referer_url tiktok.com  # AdGuard URL Tracking
 referer_video_id tiktok.com  # AdGuard URL Tracking
 referid singtao.ca  # AdGuard URL Tracking
 referral open.spotify.com  # AdGuard URL Tracking
+referral_code facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 referral_content homes.co.jp  # AdGuard URL Tracking
+referral_story_type facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 referred_by airvpn.org  # AdGuard URL Tracking
 referrer ck12.org  # AdGuard URL Tracking
 referrer crunchyroll.com  # AdGuard URL Tracking
@@ -1417,10 +1654,13 @@ referrer_url reddit.app.link  # AdGuard URL Tracking
 referrerCode blog.naver.com  # AdGuard URL Tracking
 referrerScenario sharepoint.com  # AdGuard URL Tracking
 referrerSource healthgrades.com  # AdGuard URL Tracking
+referringContentType allrecipes.com  # ClearURLs (allrecipes.com), reviewed 2026-12-20
+referringId allrecipes.com  # ClearURLs (allrecipes.com), reviewed 2026-12-20
 referringSource nytimes.com  # AdGuard URL Tracking
 refID netgames.de  # AdGuard URL Tracking
 refined tokopedia.com  # AdGuard URL Tracking
 reflink wsj.com  # AdGuard URL Tracking
+refPageId roblox.com  # ClearURLs (roblox.com), reviewed 2026-12-20
 refsrc twitter.com  # AdGuard URL Tracking
 refsrc x.com  # AdGuard URL Tracking
 refTag sell.amazon.de  # AdGuard URL Tracking
@@ -1444,9 +1684,12 @@ ri news.ksb.co.jp  # AdGuard URL Tracking
 ri yorozoonews.jp  # AdGuard URL Tracking
 rid canadapost-postescanada.ca  # AdGuard URL Tracking
 rid giphy.com  # AdGuard URL Tracking
+RID realtor.com  # ClearURLs (realtor.com), reviewed 2026-12-20
 rid stacksocial.com  # AdGuard URL Tracking
+riftinfo redfin.com  # ClearURLs (redfin.com), reviewed 2026-12-20
 rlid nesine.com  # AdGuard URL Tracking
 rmai teinei.co.jp  # AdGuard URL Tracking
+rmatt backcountry.com  # ClearURLs (backcountry.com), reviewed 2026-12-20
 ro kab.co.jp  # AdGuard URL Tracking
 ro kfb.co.jp  # AdGuard URL Tracking
 ro khb-tv.co.jp  # AdGuard URL Tracking
@@ -1462,9 +1705,11 @@ rsta paypal.com  # AdGuard URL Tracking
 rsv_pq www.baidu.com  # AdGuard URL Tracking
 rsv_t www.baidu.com  # AdGuard URL Tracking
 rt note.com  # AdGuard URL Tracking
+rtoken zillow.com  # ClearURLs (zillow.com), reviewed 2026-12-20
 rubricAlias sravni.ru  # AdGuard URL Tracking
 run_key lenovo.com  # AdGuard URL Tracking
 rURL byn.kr  # AdGuard URL Tracking
+rv meetup.com  # ClearURLs (meetup.com), reviewed 2026-12-20
 s accounts.adblockplus.org  # AdGuard URL Tracking
 s awaliwa.com  # AdGuard URL Tracking
 s scoopzapp.com  # AdGuard URL Tracking
@@ -1490,8 +1735,10 @@ sc_lid puma.com  # AdGuard URL Tracking
 sc_llid avansas.com  # AdGuard URL Tracking
 sc_llid puma.com  # AdGuard URL Tracking
 sc_out realestate.yahoo.co.jp  # AdGuard URL Tracking
+sc_referrer snapchat.com  # ClearURLs (snapchat.com), reviewed 2026-12-20
 sc_src avansas.com  # AdGuard URL Tracking
 sc_src puma.com  # AdGuard URL Tracking
+sc_ua snapchat.com  # ClearURLs (snapchat.com), reviewed 2026-12-20
 sc_uid avansas.com  # AdGuard URL Tracking
 sc_uid puma.com  # AdGuard URL Tracking
 scene mp.weixin.qq.com  # AdGuard URL Tracking
@@ -1499,6 +1746,7 @@ sci rumble.com  # AdGuard URL Tracking
 scid kaigonoshigoto.jp  # AdGuard URL Tracking
 scid rakuten-wallet.co.jp  # AdGuard URL Tracking
 scid rakuten.co.jp  # AdGuard URL Tracking
+sd vitamix.com  # ClearURLs (vitamix.com), reviewed 2026-12-20
 sdata sharepoint.com  # AdGuard URL Tracking
 sdtid slickdeals.net  # AdGuard URL Tracking
 sdtrk slickdeals.net  # AdGuard URL Tracking
@@ -1510,8 +1758,14 @@ searchId immobilienscout24.de  # AdGuard URL Tracking
 searchId meetup.com  # AdGuard URL Tracking
 sec_user_id tiktok.com  # AdGuard URL Tracking
 seesaa_related calciomatome.net  # AdGuard URL Tracking
+seid bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 send_time scoopzapp.com  # AdGuard URL Tracking
+sending_id autoplus.fr  # ClearURLs (autoplus.fr), reviewed 2026-12-20
+seq_no novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
+seq_no seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
+ServiceType gamespot.com  # ClearURLs (gamespot.com), reviewed 2026-12-20
 sess_id click.speee-ad.jp  # AdGuard URL Tracking
+session_id live.bilibili.com  # ClearURLs (live.bilibili.com), reviewed 2026-12-20
 SFID spotfund.com  # AdGuard URL Tracking
 sfmc_activity_id vercel.com  # AdGuard URL Tracking
 sfmc_activity_name vercel.com  # AdGuard URL Tracking
@@ -1521,23 +1775,39 @@ sfmc_channel vercel.com  # AdGuard URL Tracking
 sfmc_journey_id vercel.com  # AdGuard URL Tracking
 sfmc_journey_name vercel.com  # AdGuard URL Tracking
 sgrp nytimes.com  # AdGuard URL Tracking
+sh forbes.com  # ClearURLs (forbes.com), reviewed 2026-12-20
 share deepl.com  # AdGuard URL Tracking
 share quora.com  # AdGuard URL Tracking
 share.ref voicy.jp  # AdGuard URL Tracking
+share_app_name tiktok.com  # ClearURLs (tiktok.com), reviewed 2026-12-20
 share_author_id tiktok.com  # AdGuard URL Tracking
 share_channel xiaohongshu.com  # AdGuard URL Tracking
 share_code zhihu.com  # AdGuard URL Tracking
+share_crt_v taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+share_crt_v tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+share_from bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 share_from operanewsapp.com  # AdGuard URL Tracking
+share_from_user_hidden xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 share_id change.org  # AdGuard URL Tracking
+share_id click.redditmail.com  # ClearURLs (reddit), reviewed 2026-12-20
 share_id smartnews.com  # AdGuard URL Tracking
 share_id sport.sky.it  # AdGuard URL Tracking
+share_id xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
+share_iid tiktok.com  # ClearURLs (tiktok.com), reviewed 2026-12-20
 share_img temu.com  # AdGuard URL Tracking
+share_intent change.org  # ClearURLs (change.org), reviewed 2026-12-20
 share_location spotfund.com  # AdGuard URL Tracking
+share_medium bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+share_plat bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 share_region tiktok.com  # AdGuard URL Tracking
+share_session_id bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+share_source bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+share_tag bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 sharedid bestbuycreators.7tiv.net  # AdGuard URL Tracking
 sharedid microsoft.msafflnk.net  # AdGuard URL Tracking
 shareFrom coolapk.com  # AdGuard URL Tracking
 shareid expressvpn.com  # AdGuard URL Tracking
+shareRedId xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 shareUid coolapk.com  # AdGuard URL Tracking
 shopId teknosa.com  # AdGuard URL Tracking
 shortlink digital.pumb.ua  # AdGuard URL Tracking
@@ -1551,6 +1821,8 @@ showSignupPopup cam4.com  # AdGuard URL Tracking
 shpxid boncharge.com  # AdGuard URL Tracking
 shrsl_analytics_sscid shareasale-analytics.com  # AdGuard URL Tracking
 shrsl_analytics_sstid shareasale-analytics.com  # AdGuard URL Tracking
+sid allegro.pl  # ClearURLs (allegro.pl), reviewed 2026-12-20
+sid mozillazine.org  # ClearURLs (mozillazine.org), reviewed 2026-12-20
 sid tapatalk.com  # AdGuard URL Tracking
 sid teknosa.com  # AdGuard URL Tracking
 signature bandsintown.com  # AdGuard URL Tracking
@@ -1562,16 +1834,20 @@ site tezfiles.com  # AdGuard URL Tracking
 site xxvidsx.com  # AdGuard URL Tracking
 site yna.co.kr  # AdGuard URL Tracking
 site_id 3movs.com  # AdGuard URL Tracking
+site_id autoplus.fr  # ClearURLs (autoplus.fr), reviewed 2026-12-20
 siteID coursera.org  # AdGuard URL Tracking
 sku_id temu.com  # AdGuard URL Tracking
 slot_index click.speee-ad.jp  # AdGuard URL Tracking
 slref simplelogin.io  # AdGuard URL Tracking
+sm tb.cn  # ClearURLs (tb.cn), reviewed 2026-12-20
 smc1 dashboard.wedare.pl  # AdGuard URL Tracking
 smc2 dashboard.wedare.pl  # AdGuard URL Tracking
 smc2 marketing.net.idealo-partner.com  # AdGuard URL Tracking
 smc5 marketing.net.idealo-partner.com  # AdGuard URL Tracking
 smclient gog.com  # AdGuard URL Tracking
+smid nytimes.com  # ClearURLs (nytimes.com), reviewed 2026-12-20
 SmRcid so-net.ne.jp  # AdGuard URL Tracking
+snr steampowered.com  # ClearURLs (steampowered), reviewed 2026-12-20
 sns_share_token readyfor.jp  # AdGuard URL Tracking
 social sport.sky.it  # AdGuard URL Tracking
 social_share_type tiktok.com  # AdGuard URL Tracking
@@ -1579,6 +1855,7 @@ socialAlias kinopoisk.ru  # AdGuard URL Tracking
 soft dvdfab.org  # AdGuard URL Tracking
 soft streamfab.jp  # AdGuard URL Tracking
 source 4kdownload.com  # AdGuard URL Tracking
+source agata88.com  # ClearURLs (agata88.com), reviewed 2026-12-20
 source app.startpage.com  # AdGuard URL Tracking
 source auto.de  # AdGuard URL Tracking
 source biccamera.com  # AdGuard URL Tracking
@@ -1589,20 +1866,28 @@ source cnn.com  # AdGuard URL Tracking
 source cyberghostvpn.com  # AdGuard URL Tracking
 source cybernews.com  # AdGuard URL Tracking
 source edx.org  # AdGuard URL Tracking
+source eonline.com  # ClearURLs (eonline.com), reviewed 2026-12-20
+source fiverr.com  # ClearURLs (fiverr.com), reviewed 2026-12-20
 source immobilienscout24.de  # AdGuard URL Tracking
 source incogni.com  # AdGuard URL Tracking
 source moffme.com  # AdGuard URL Tracking
 source myaccount.google.com  # AdGuard URL Tracking
 source navan.com  # AdGuard URL Tracking
 source netflix.com  # AdGuard URL Tracking
+source newyorker.com  # ClearURLs (newyorker.com), reviewed 2026-12-20
+source norml.org  # ClearURLs (norml.org), reviewed 2026-12-20
+source novinky.cz  # ClearURLs (novinky.cz), reviewed 2026-12-20
 source owlclick.com  # AdGuard URL Tracking
 source rdrtr.com  # AdGuard URL Tracking
 source semrush.com  # AdGuard URL Tracking
+source seznamzpravy.cz  # ClearURLs (seznamzpravy.cz), reviewed 2026-12-20
 source shimotsuke.co.jp  # AdGuard URL Tracking
 source spotfund.com  # AdGuard URL Tracking
+source swp.de  # ClearURLs (swp.de), reviewed 2026-12-20
 source tcgplayer.com  # AdGuard URL Tracking
 source teknosa.com  # AdGuard URL Tracking
 source theathletic.com  # AdGuard URL Tracking
+source tiktok.com  # ClearURLs (tiktok.com), reviewed 2026-12-20
 source tradingview.com  # AdGuard URL Tracking
 source tumblr.com  # AdGuard URL Tracking
 source vivareal.com.br  # AdGuard URL Tracking
@@ -1613,6 +1898,8 @@ source_caller digital.pumb.ua  # AdGuard URL Tracking
 source_caller getir.com  # AdGuard URL Tracking
 source_caller shop.adidas.jp  # AdGuard URL Tracking
 source_id bilibili.com  # AdGuard URL Tracking
+source_impression_id airbnb.com  # ClearURLs (airbnb), reviewed 2026-12-20
+source_location change.org  # ClearURLs (change.org), reviewed 2026-12-20
 source_type skyeng.ru  # AdGuard URL Tracking
 source_type skysmart.ru  # AdGuard URL Tracking
 source_ve_path youtube-nocookie.com  # AdGuard URL Tracking
@@ -1621,25 +1908,43 @@ source_ve_path youtubekids.com  # AdGuard URL Tracking
 sourceId filmzie.com  # AdGuard URL Tracking
 sourceId peepshow.com  # AdGuard URL Tracking
 sourceId stripchat.com  # AdGuard URL Tracking
+sourceType taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+sourceType tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 sp_atk shopee.co.id  # AdGuard URL Tracking
 sp_atk shopee.co.th  # AdGuard URL Tracking
+sp_atk shopee.com  # ClearURLs (shopee), reviewed 2026-12-20
 sp_atk shopee.ph  # AdGuard URL Tracking
 sp_cid open.spotify.com  # AdGuard URL Tracking
+sp_tk taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+sp_tk tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 sPartner cosse.de  # AdGuard URL Tracking
 sPartner ejoker.de  # AdGuard URL Tracking
+sPartner office-partner.de  # ClearURLs (office-partner.de), reviewed 2026-12-20
 sPartner www.hitseller.de  # AdGuard URL Tracking
 sPartner www.technikdirekt.de  # AdGuard URL Tracking
 spec_gallery_id temu.com  # AdGuard URL Tracking
 sphrase_id vodopad.ru  # AdGuard URL Tracking
+spJobID moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
+spm_id_from bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+spm_id_from space.bilibili.com  # ClearURLs (space.bilibili.com), reviewed 2026-12-20
+spMailingID moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
 spmid bilibili.com  # AdGuard URL Tracking
 spn bandsintown.com  # AdGuard URL Tracking
+spReportId moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
+spUserID moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
+sr techcrunch.com  # ClearURLs (techcrunch), reviewed 2026-12-20
 sr vpnpay.io  # AdGuard URL Tracking
 sr_fr stanby.com  # AdGuard URL Tracking
 src bestbuy.com  # AdGuard URL Tracking
 src carviewform.yahoo.co.jp  # AdGuard URL Tracking
+src lazada.com  # ClearURLs (lazada), reviewed 2026-12-20
 src m.1688.com  # AdGuard URL Tracking
+src mozilla.org  # ClearURLs (mozilla.org), reviewed 2026-12-20
 src qms.ru  # AdGuard URL Tracking
+src shutterstock.com  # ClearURLs (shutterstock.com), reviewed 2026-12-20
 src slickdeals.net  # AdGuard URL Tracking
+src thunderbird.net  # ClearURLs (thunderbird.net), reviewed 2026-12-20
+src tokopedia.com  # ClearURLs (tokopedia.com), reviewed 2026-12-20
 src tracking.narvar.com  # AdGuard URL Tracking
 src ups.com  # AdGuard URL Tracking
 src wuzhuiso.com  # AdGuard URL Tracking
@@ -1652,19 +1957,23 @@ src_player streamable.com  # AdGuard URL Tracking
 src_tab_page_id shein.co.uk  # AdGuard URL Tracking
 src_tab_page_id shein.com  # AdGuard URL Tracking
 src_uin urlshare.cn  # AdGuard URL Tracking
+srcc onet.pl  # ClearURLs (onet.pl), reviewed 2026-12-20
 srcid mp.weixin.qq.com  # AdGuard URL Tracking
 srcmarker2 onetwotrip.com  # AdGuard URL Tracking
 srctype urlshare.cn  # AdGuard URL Tracking
 sref bloomberg.com  # AdGuard URL Tracking
 sref go.redirectingat.com  # AdGuard URL Tracking
 srnd bloomberg.com  # AdGuard URL Tracking
+srno flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
 srtk instagram.com  # AdGuard URL Tracking
 ss_id sp.nicovideo.jp  # AdGuard URL Tracking
 ss_pos sp.nicovideo.jp  # AdGuard URL Tracking
+ssid flipkart.com  # ClearURLs (flipkart), reviewed 2026-12-20
 start_date_time bandsintown.com  # AdGuard URL Tracking
 statsUID faphouse.com  # AdGuard URL Tracking
 stid dzen.ru  # AdGuard URL Tracking
 stkn instagram.com  # AdGuard URL Tracking
+stl hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 sub-campaign ubereats.com  # AdGuard URL Tracking
 sub_1 fon.bet  # AdGuard URL Tracking
 sub_rt comemo.nikkei.com  # AdGuard URL Tracking
@@ -1704,6 +2013,8 @@ subId3 bestbuycreators.7tiv.net  # AdGuard URL Tracking
 subpid toomics.com  # AdGuard URL Tracking
 suid adesampa.com.br  # AdGuard URL Tracking
 suid cam4.com  # AdGuard URL Tracking
+suid taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+suid tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 sv1 boots.com  # AdGuard URL Tracking
 sv1 muskelmacher-shop.de  # AdGuard URL Tracking
 sv1 reifen24.de  # AdGuard URL Tracking
@@ -1712,7 +2023,12 @@ sv_campaign_id muskelmacher-shop.de  # AdGuard URL Tracking
 sv_campaign_id reifen24.de  # AdGuard URL Tracking
 sv_campaign_id zavvi.com  # AdGuard URL Tracking
 svlink bestbuycreators.7tiv.net  # AdGuard URL Tracking
+swnt hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 szFrom login.sooplive.com  # AdGuard URL Tracking
+sznclid faei.cz  # ClearURLs (faei.cz), reviewed 2026-12-20
+sznclid iprima.cz  # ClearURLs (iprima.cz), reviewed 2026-12-20
+sznclid nova.cz  # ClearURLs (nova.cz), reviewed 2026-12-20
+sznclid respekt.cz  # ClearURLs (respekt.cz), reviewed 2026-12-20
 t s.awa.fm  # AdGuard URL Tracking
 t zozo.jp  # AdGuard URL Tracking
 t_exp wetransfer.com  # AdGuard URL Tracking
@@ -1725,6 +2041,7 @@ t_ts wetransfer.com  # AdGuard URL Tracking
 taboola_click_id wesleyfinancialgroup.typeform.com  # AdGuard URL Tracking
 tag 1xlite-12669.pro  # AdGuard URL Tracking
 tag agoda.com  # AdGuard URL Tracking
+tag ceneo.pl  # ClearURLs (ceneo.pl), reviewed 2026-12-20
 tag japan.cnet.com  # AdGuard URL Tracking
 tag3 decathlon.pl  # AdGuard URL Tracking
 tag3 ibood.com  # AdGuard URL Tracking
@@ -1736,18 +2053,22 @@ targetid target.com  # AdGuard URL Tracking
 tbl techbook.de  # AdGuard URL Tracking
 tblci wesleyfinancialgroup.typeform.com  # AdGuard URL Tracking
 tc steuer.check24.de  # AdGuard URL Tracking
+tctx netflix.com  # ClearURLs (netflix), reviewed 2026-12-20
 td theregister.com  # AdGuard URL Tracking
 telemetry-client-id services.addons.mozilla.org  # AdGuard URL Tracking
 temp_session windscribe.com  # AdGuard URL Tracking
 tenantId peepshow.com  # AdGuard URL Tracking
+terminal_id aliexpress.com  # ClearURLs (aliexpress), reviewed 2026-12-20
 tg zerkalo.io  # AdGuard URL Tracking
 tg_rhash provereno.media  # AdGuard URL Tracking
+TheTime gamespot.com  # ClearURLs (gamespot.com), reviewed 2026-12-20
 timestamp querie.me  # AdGuard URL Tracking
 tkSid pages.tmall.com  # AdGuard URL Tracking
 token elgato.com  # AdGuard URL Tracking
 tokenId rd.bizrate.com  # AdGuard URL Tracking
 top shimotsuke.co.jp  # AdGuard URL Tracking
 top_gallery_url temu.com  # AdGuard URL Tracking
+tpa youku.com  # ClearURLs (youku.com), reviewed 2026-12-20
 tr_aid strongvpn.com  # AdGuard URL Tracking
 traceid coupang.com  # AdGuard URL Tracking
 traceId taobao.com  # AdGuard URL Tracking
@@ -1758,13 +2079,18 @@ track manga.nicovideo.jp  # AdGuard URL Tracking
 track nicoebook.jp  # AdGuard URL Tracking
 track qianfan.cloud.baidu.com  # AdGuard URL Tracking
 track seiga.nicovideo.jp  # AdGuard URL Tracking
+track_click gog.com  # ClearURLs (gog.com), reviewed 2026-12-20
 track_id bilibili.com  # AdGuard URL Tracking
 trackcode vk.com  # AdGuard URL Tracking
 trackcode vk.ru  # AdGuard URL Tracking
 trackid bilibili.com  # AdGuard URL Tracking
 trackid dvdfab.cn  # AdGuard URL Tracking
 trackid dvdfab.org  # AdGuard URL Tracking
+trackId netflix.com  # ClearURLs (netflix), reviewed 2026-12-20
 trackid streamfab.jp  # AdGuard URL Tracking
+trackInfo taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+trackInfo tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+tracking facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 tracking_cid vodafone.com.tr  # AdGuard URL Tracking
 tracking_id beacon-recommend.tower.jp  # AdGuard URL Tracking
 trackingCode blog.naver.com  # AdGuard URL Tracking
@@ -1794,7 +2120,13 @@ trk pages.awscloud.com  # AdGuard URL Tracking
 trk registration.awsevents.com  # AdGuard URL Tracking
 trk wetransfer.com  # AdGuard URL Tracking
 trk xkcd.com  # AdGuard URL Tracking
+trkid tokopedia.com  # ClearURLs (tokopedia.com), reviewed 2026-12-20
+ts m.bilibili.com  # ClearURLs (m.bilibili.com), reviewed 2026-12-20
 tst dzen.ru  # AdGuard URL Tracking
+tt_content twitch.com  # ClearURLs (twitch), reviewed 2026-12-20
+tt_medium twitch.com  # ClearURLs (twitch), reviewed 2026-12-20
+turing_bucket taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+turing_bucket tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 tw_adid code-wallets.com  # AdGuard URL Tracking
 twitchReferral gaming.amazon.com  # AdGuard URL Tracking
 type get.adobe.com  # AdGuard URL Tracking
@@ -1803,6 +2135,7 @@ typeform-source wesleyfinancialgroup.typeform.com  # AdGuard URL Tracking
 tyutm_campaign trendyol.com  # AdGuard URL Tracking
 tyutm_medium trendyol.com  # AdGuard URL Tracking
 tyutm_source trendyol.com  # AdGuard URL Tracking
+u1 walmart.com  # ClearURLs (walmart.com), reviewed 2026-12-20
 uclick_id uber.com  # AdGuard URL Tracking
 ug_btm tiktok.com  # AdGuard URL Tracking
 ui fnnews.com  # AdGuard URL Tracking
@@ -1816,8 +2149,12 @@ uiaid rakumachi.jp  # AdGuard URL Tracking
 uin mp.weixin.qq.com  # AdGuard URL Tracking
 um smbc.co.jp  # AdGuard URL Tracking
 umt_source bunte.de  # AdGuard URL Tracking
+un taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+un tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 union_lens taobao.com  # AdGuard URL Tracking
 union_lens tmall.com  # AdGuard URL Tracking
+unique_k bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
+UniqueID gamespot.com  # ClearURLs (gamespot.com), reviewed 2026-12-20
 unp_tpcid paypal.com  # AdGuard URL Tracking
 unptid paypal.com  # AdGuard URL Tracking
 url_id proton.me  # AdGuard URL Tracking
@@ -1829,24 +2166,33 @@ us smbc.co.jp  # AdGuard URL Tracking
 user_agent app.adjust.com  # AdGuard URL Tracking
 user_agent web.vstat.info  # AdGuard URL Tracking
 user_flow change.org  # AdGuard URL Tracking
+user_number_id tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 UserId faphouse.com  # AdGuard URL Tracking
 userId stripchat.com  # AdGuard URL Tracking
 usrclk doda.jp  # AdGuard URL Tracking
 usrclk_searchListCassette doda.jp  # AdGuard URL Tracking
+ut_sk taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+ut_sk tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
+utkn taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+utkn tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 utm gorodche.ru  # AdGuard URL Tracking
 utmid banggood.com  # AdGuard URL Tracking
 utml_campaign blog.qiita.com  # AdGuard URL Tracking
 utmToken ostrovok.ru  # AdGuard URL Tracking
+utparam taobao.com  # ClearURLs (taobao.com), reviewed 2026-12-20
+utparam tmall.com  # ClearURLs (tmall.com), reviewed 2026-12-20
 utparam-url aliexpress.com  # AdGuard URL Tracking
 v click.speee-ad.jp  # AdGuard URL Tracking
 v_p mp.weixin.qq.com  # AdGuard URL Tracking
 valid faphouse.com  # AdGuard URL Tracking
 variant tagomago.pl  # AdGuard URL Tracking
+vd_source bilibili.com  # ClearURLs (bilibili.com), reviewed 2026-12-20
 veb faphouse.com  # AdGuard URL Tracking
 vehicle bestbuy.com  # AdGuard URL Tracking
 vep faphouse.com  # AdGuard URL Tracking
 ver dvdfab.org  # AdGuard URL Tracking
 version tally.so  # AdGuard URL Tracking
+vet google.com  # ClearURLs (google), reviewed 2026-12-20
 vfrm iqiyi.com  # AdGuard URL Tracking
 vfrmblk iqiyi.com  # AdGuard URL Tracking
 vfrmrst iqiyi.com  # AdGuard URL Tracking
@@ -1855,23 +2201,29 @@ via matrix.to  # AdGuard URL Tracking
 via nicovideo.jp  # AdGuard URL Tracking
 via raycast.com  # AdGuard URL Tracking
 via sincode.ai  # AdGuard URL Tracking
+video_source facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 viewing_source sp.nicovideo.jp  # AdGuard URL Tracking
 vis duckduckgo.com  # AdGuard URL Tracking
+visit_id live.bilibili.com  # ClearURLs (live.bilibili.com), reviewed 2026-12-20
 visitId netmonet.co  # AdGuard URL Tracking
 visitor_id moebel.de  # AdGuard URL Tracking
 visitor_status moebel.de  # AdGuard URL Tracking
 vk zerkalo.io  # AdGuard URL Tracking
 vkTop sportsbull.jp  # AdGuard URL Tracking
 vrfl instagram.com  # AdGuard URL Tracking
+vss hh.ru  # ClearURLs (hhdotru), reviewed 2026-12-20
 wa_ref usaa.com  # AdGuard URL Tracking
 waad and-pro.jp  # AdGuard URL Tracking
+waad nikkei.com  # ClearURLs (nikkei), reviewed 2026-12-20
 waad sbisec.co.jp  # AdGuard URL Tracking
 waad zurichlife.co.jp  # AdGuard URL Tracking
 wadd wowma.jp  # AdGuard URL Tracking
 WBAPIAnalysisOriUICodes mp.weixin.qq.com  # AdGuard URL Tracking
+wbdcd tchibo.de  # ClearURLs (tchibo.de), reviewed 2026-12-20
 web_only blog.twitch.tv  # AdGuard URL Tracking
 web_src adj.st  # AdGuard URL Tracking
 webPushId euronews.com  # AdGuard URL Tracking
+webUserId moosejaw.com  # ClearURLs (moosejaw.com), reviewed 2026-12-20
 wgexpiry decathlon.pl  # AdGuard URL Tracking
 wgexpiry ibood.com  # AdGuard URL Tracking
 wgu decathlon.pl  # AdGuard URL Tracking
@@ -1893,6 +2245,7 @@ wt_inf hepsiburada.com  # AdGuard URL Tracking
 wt_pc hepsiburada.com  # AdGuard URL Tracking
 wt_so hepsiburada.com  # AdGuard URL Tracking
 wTime coupang.com  # AdGuard URL Tracking
+wtsid facebook.com  # ClearURLs (facebook), reviewed 2026-12-20
 x_hk v.daum.net  # AdGuard URL Tracking
 x_imp v.daum.net  # AdGuard URL Tracking
 xadid bookoffonline.co.jp  # AdGuard URL Tracking
@@ -1900,7 +2253,9 @@ xcust go.redirectingat.com  # AdGuard URL Tracking
 xdm_c html5.gamedistribution.com  # AdGuard URL Tracking
 xdm_e html5.gamedistribution.com  # AdGuard URL Tracking
 xdm_p html5.gamedistribution.com  # AdGuard URL Tracking
+xhsshare xiaohongshu.com  # ClearURLs (xiaohongshu.com), reviewed 2026-12-20
 xhUserId faphouse.com  # AdGuard URL Tracking
+xid prvnizpravy.cz  # ClearURLs (prvnizpravy.cz), reviewed 2026-12-20
 xId taobao.com  # AdGuard URL Tracking
 xid_param_2 nesine.com  # AdGuard URL Tracking
 xMktId pages.tmall.com  # AdGuard URL Tracking
@@ -1908,8 +2263,10 @@ xmt threads.com  # AdGuard URL Tracking
 xmt threads.net  # AdGuard URL Tracking
 xptdk shopee.co.id  # AdGuard URL Tracking
 xptdk shopee.co.th  # AdGuard URL Tracking
+xptdk shopee.com  # ClearURLs (shopee), reviewed 2026-12-20
 xptdk shopee.ph  # AdGuard URL Tracking
 xsdata sharepoint.com  # AdGuard URL Tracking
+xt_at diepresse.com  # ClearURLs (diepresse.com), reviewed 2026-12-20
 xtok instagram.com  # AdGuard URL Tracking
 xuid comic.k-manga.jp  # AdGuard URL Tracking
 xvcid expressvpn.com  # AdGuard URL Tracking

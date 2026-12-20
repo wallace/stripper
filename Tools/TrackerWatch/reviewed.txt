@@ -8,3 +8,99 @@ rnid amazon.com              # a search-results refinement (department, brand)
 qualifier amazon.com         # part of Amazon search queries
 field-lbr_brands_browse-bin amazon.com   # Amazon's brand filter
 th amazon.com                # selects which product variant is shown
+
+# First-pass review, 2026-12-20 (see the Tracker watch issue)
+analytics_trace_id                       # Shopify sign-in pages need it (AdGuard exempts them)
+pl -parade.it                            # site guessed wrongly
+_v arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+api arms-retcode.aliyuncs.com            # an analytics beacon endpoint, not a link people share
+begin arms-retcode.aliyuncs.com          # an analytics beacon endpoint, not a link people share
+behavior arms-retcode.aliyuncs.com       # an analytics beacon endpoint, not a link people share
+c2 arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+c3 arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+code arms-retcode.aliyuncs.com           # an analytics beacon endpoint, not a link people share
+ct arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+dl arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+enableLinkTrace arms-retcode.aliyuncs.com # an analytics beacon endpoint, not a link people share
+enableSPA arms-retcode.aliyuncs.com      # an analytics beacon endpoint, not a link people share
+environment arms-retcode.aliyuncs.com    # an analytics beacon endpoint, not a link people share
+flag arms-retcode.aliyuncs.com           # an analytics beacon endpoint, not a link people share
+msg arms-retcode.aliyuncs.com            # an analytics beacon endpoint, not a link people share
+page arms-retcode.aliyuncs.com           # an analytics beacon endpoint, not a link people share
+pid arms-retcode.aliyuncs.com            # an analytics beacon endpoint, not a link people share
+post_res arms-retcode.aliyuncs.com       # an analytics beacon endpoint, not a link people share
+pv_id arms-retcode.aliyuncs.com          # an analytics beacon endpoint, not a link people share
+release arms-retcode.aliyuncs.com        # an analytics beacon endpoint, not a link people share
+sample arms-retcode.aliyuncs.com         # an analytics beacon endpoint, not a link people share
+sampling arms-retcode.aliyuncs.com       # an analytics beacon endpoint, not a link people share
+sr arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+success arms-retcode.aliyuncs.com        # an analytics beacon endpoint, not a link people share
+tag arms-retcode.aliyuncs.com            # an analytics beacon endpoint, not a link people share
+traceId arms-retcode.aliyuncs.com        # an analytics beacon endpoint, not a link people share
+uid arms-retcode.aliyuncs.com            # an analytics beacon endpoint, not a link people share
+vp arms-retcode.aliyuncs.com             # an analytics beacon endpoint, not a link people share
+hash autoplus.fr                         # may identify the article
+intl bestbuy.com                         # intl=nosplash skips the country chooser
+callback bilibili.com                    # used by sign-in and payment pages
+mid bilibili.com                         # a user ID on profile pages
+p billiger.de                            # page or product number
+_returnURL cell.com                      # where to return after signing in
+app facebook.com                         # selects the app context
+idorvanity facebook.com                  # identifies the profile or page
+pageid facebook.com                      # identifies the page
+entrypoint firefox.com                   # part of Firefox account sign-up flows
+form_type firefox.com                    # part of Firefox account sign-up flows
+_u google.com                            # unclear purpose; rule would cover Gmail and Docs
+cad google.com                           # part of google.com/url redirect links
+cd google.com                            # part of google.com/url redirect links
+je google.com                            # used by redirect links
+referrer google.com                      # used by sign-in flows
+sa google.com                            # used by Maps and redirect links
+site google.com                          # can be part of a search
+source google.com                        # used by Docs and Maps (rule would cover all google.com subdomains)
+usg google.com                           # signs google.com/url redirects; without it Google shows a warning page
+share hs.fi                              # gift-article token; removing it brings back the paywall
+cancelUrl idealo.de                      # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+disc idealo.de                           # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+lcb idealo.de                            # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+leadOutUrl idealo.de                     # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+offerListId idealo.de                    # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+osId idealo.de                           # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+sid idealo.de                            # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+siteId idealo.de                         # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+src idealo.de                            # idealo's outbound shop links need these to redirect (leadOutUrl, cancelUrl, offerListId…)
+x lidl.com                               # rule is for newsletter.lidl.com only; too broad for all of lidl.com
+aComposeInputSearch marketscreener.com   # search and forum parameters (mots, type_recherche…) and redirects
+add_mots marketscreener.com              # search and forum parameters (mots, type_recherche…) and redirects
+countview marketscreener.com             # search and forum parameters (mots, type_recherche…) and redirects
+lien marketscreener.com                  # search and forum parameters (mots, type_recherche…) and redirects
+mots marketscreener.com                  # search and forum parameters (mots, type_recherche…) and redirects
+noredirect marketscreener.com            # search and forum parameters (mots, type_recherche…) and redirects
+RewriteLast marketscreener.com           # search and forum parameters (mots, type_recherche…) and redirects
+type_recherche marketscreener.com        # search and forum parameters (mots, type_recherche…) and redirects
+type_recherche_forum marketscreener.com  # search and forum parameters (mots, type_recherche…) and redirects
+as mozilla.org                           # rule is for support.mozilla.org only
+platform mozilla.org                     # picks which download to offer
+ad_click_id re.com                       # site guessed wrongly (MercadoLibre, not re.com)
+DEAL_ID re.com                           # site guessed wrongly (MercadoLibre, not re.com)
+L re.com                                 # site guessed wrongly (MercadoLibre, not re.com)
+pdp_filters re.com                       # site guessed wrongly (MercadoLibre, not re.com)
+position re.com                          # site guessed wrongly (MercadoLibre, not re.com)
+S re.com                                 # site guessed wrongly (MercadoLibre, not re.com)
+search_layout re.com                     # site guessed wrongly (MercadoLibre, not re.com)
+T re.com                                 # site guessed wrongly (MercadoLibre, not re.com)
+tracking_id re.com                       # site guessed wrongly (MercadoLibre, not re.com)
+type re.com                              # site guessed wrongly (MercadoLibre, not re.com)
+V re.com                                 # site guessed wrongly (MercadoLibre, not re.com)
+price taobao.com                         # a price filter
+shareurl taobao.com                      # the shared page address
+shareToken thetimes.co.uk                # gift-article token; removing it brings back the paywall
+price tmall.com                          # a price filter
+shareurl tmall.com                       # the shared page address
+whid tokopedia.com                       # warehouse ID; affects stock and price shown
+type xiaohongshu.com                     # selects the note type shown
+verifyBiz xiaohongshu.com                # part of the captcha flow
+verifyType xiaohongshu.com               # part of the captcha flow
+verifyUuid xiaohongshu.com               # part of the captcha flow
+xsec_source xiaohongshu.com              # pairs with xsec_token, which notes need to open
+lr ya.ru                                 # Yandex search region; changes results
