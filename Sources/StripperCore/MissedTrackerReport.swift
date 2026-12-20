@@ -4,7 +4,7 @@ import Foundation
 /// form and a pre-filled email. Nothing is sent by the app; these only open the
 /// user's browser or mail app, where they can edit or discard the report.
 public struct MissedTrackerReport: Sendable {
-    public static let issueFormURL = URL(string: "https://github.com/wallace/stripper/issues/new")!
+    public static let issueFormURL = URL(string: "https://github.com/silkyapps/link-stripper/issues/new")!
     public static let emailAddress = "hello@silkyapps.com"
 
     /// The web link to report, if the text is a single http(s) URL.

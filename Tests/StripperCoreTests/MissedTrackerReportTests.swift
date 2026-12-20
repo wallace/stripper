@@ -13,7 +13,7 @@ struct MissedTrackerReportTests {
     @Test func prefillsTheGitHubIssueForm() {
         let r = MissedTrackerReport(clipboardText: "  \(link)\n", appVersion: "1.0")
         #expect(r.githubURL.host == "github.com")
-        #expect(r.githubURL.path == "/wallace/stripper/issues/new")
+        #expect(r.githubURL.path == "/silkyapps/link-stripper/issues/new")
         let q = query(r.githubURL)
         #expect(q["template"] == "missed-tracker.yml")
         #expect(q["link"] == link)
