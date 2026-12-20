@@ -35,9 +35,9 @@
 | Price | Free |
 | Age rating | 4+ (answer "None" to everything) |
 | Copyright | 2026 Silky Apps |
-| Support URL | https://github.com/wallace/stripper/issues |
-| Marketing URL | https://github.com/wallace/stripper |
-| Privacy Policy URL | https://github.com/wallace/stripper/blob/main/PRIVACY.md |
+| Support URL | https://silkyapps.com/link-stripper/support/ |
+| Marketing URL | https://silkyapps.com/link-stripper/ |
+| Privacy Policy URL | https://silkyapps.com/link-stripper/privacy/ |
 | App Privacy | Data Not Collected |
 
 **Promotional text (170)**

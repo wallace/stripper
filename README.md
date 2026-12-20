@@ -20,7 +20,9 @@ https://example.com/post?id=7&utm_source=twitter&fbclid=abc  →  https://exampl
 - Includes site-specific rules for YouTube, Spotify, X/Twitter, all Amazon storefronts,
   LinkedIn, Facebook, TikTok, Reddit, Google, Bing, eBay, and AliExpress.
 
-See [PRIVACY.md](PRIVACY.md) for the privacy policy.
+See [PRIVACY.md](PRIVACY.md) for the privacy policy, also published at
+<https://silkyapps.com/link-stripper/privacy/>. Help for users is at
+<https://silkyapps.com/link-stripper/support/>.
 
 ## Requirements
 

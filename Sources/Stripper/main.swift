@@ -23,8 +23,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let welcomeModel = WelcomeModel()
     private var welcomeWindow: NSWindow?
 
-    private static let privacyURL = URL(string: "https://github.com/wallace/stripper/blob/main/PRIVACY.md")!
-    private static let supportURL = URL(string: "https://github.com/wallace/stripper/issues")!
+    private static let privacyURL = URL(string: "https://silkyapps.com/link-stripper/privacy/")!
+    private static let supportURL = URL(string: "https://silkyapps.com/link-stripper/support/")!
 
     private let enabledItem = NSMenuItem(title: "Clean Copied Links", action: #selector(toggleEnabled), keyEquivalent: "")
     private let notifyItem = NSMenuItem(title: "Show Notifications", action: #selector(toggleNotifications), keyEquivalent: "")

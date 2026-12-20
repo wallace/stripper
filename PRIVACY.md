@@ -1,8 +1,9 @@
 # Link Stripper Privacy Policy
 
-_Last updated: 8 October 2026_
+_Last updated: 20 December 2026_
 
-Link Stripper does not collect, store, or share any personal data.
+Link Stripper is a Mac app published by Silky Apps. It does not collect, store, or share
+any personal data.
 
 **What the app does on your Mac**
 
@@ -15,7 +16,8 @@ Link Stripper does not collect, store, or share any personal data.
   is never touched.
 - The app remembers the last original link only in memory, so you can restore it from
   the menu. It is gone when the app quits.
-- Your settings (on/off and notifications) are stored locally by macOS.
+- Your settings (on/off, notifications and whether you've seen the welcome window) are
+  stored locally by macOS.
 
 **What the app does not do**
 
@@ -25,5 +27,6 @@ Link Stripper does not collect, store, or share any personal data.
 
 **Contact**
 
-Questions about this policy can be raised at
-<https://github.com/wallace/stripper/issues>.
+Questions about this policy can be sent to <hello@silkyapps.com>.
+
+This policy is also published at <https://silkyapps.com/link-stripper/privacy/>.
