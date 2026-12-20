@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Riverside opens new bike path</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; margin: 0; color: #1d1d1f; background: #fff; }
+  header { padding: 18px 40px; border-bottom: 1px solid #e5e5e5; font-weight: 700; font-size: 20px; }
+  main { padding: 28px 40px; max-width: 560px; }
+  .kicker { color: #c0392b; font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 0.04em; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 8px 0 14px; }
+  p { font-size: 17px; line-height: 1.55; color: #3a3a3c; }
+  .share { margin-top: 28px; padding: 18px; border-radius: 14px; background: #f5f5f7; }
+  .share-label { font-weight: 600; margin-bottom: 8px; }
+  .link { font-family: ui-monospace, Menlo, monospace; font-size: 14px; word-break: break-all; color: #3a3a3c; }
+  .link .t { color: #c0392b; }
+  button { margin-top: 12px; font-size: 16px; font-weight: 600; padding: 10px 22px; border: 0; border-radius: 22px;
+           background: #0071e3; color: white; cursor: pointer; }
+  button.done { background: #34c759; }
+</style>
+</head>
+<body>
+<header>The Riverside Gazette</header>
+<main>
+  <div class="kicker">Local news</div>
+  <h1>Riverside opens its new waterfront bike path</h1>
+  <p>The three-mile path links the old mill district to the marina, with new lighting,
+  benches and a bike repair station at each end. Cyclists were already out at dawn.</p>
+  <div class="share">
+    <div class="share-label">Share this article</div>
+    <div class="link" id="link"></div>
+    <button id="copy">Copy link</button>
+  </div>
+</main>
+<script>
+  // A typical share link, with campaign and click-tracking parameters.
+  const base = "https://example.com/news/bike-path?id=4821";
+  const tracking = "&utm_source=newsletter&utm_medium=email&utm_campaign=weekly&fbclid=IwAR2xK9pQ";
+  document.getElementById("link").innerHTML = base + '<span class="t">' + tracking.replace(/&/g, "&amp;") + "</span>";
+  const button = document.getElementById("copy");
+  button.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(base + tracking);
+    button.textContent = "Copied";
+    button.classList.add("done");
+    setTimeout(() => { button.textContent = "Copy link"; button.classList.remove("done"); }, 2500);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Segments of build/preview/raw.mov, joined with 0.3 s crossfades.
+# start end framing    (framing: full = whole 16:9 band, right = zoom 2× on
+#                       the right half, top: TextEdit and the menu bar)
+0.0  5.0  full
+10.5 16.0 full
+18.5 24.5 right
+30.5 36.3 right

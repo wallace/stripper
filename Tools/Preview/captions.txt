@@ -1,0 +1,5 @@
+# from to text   (seconds in the finished video)
+0.3  4.6  Link Stripper lives in your menu bar
+5.0  10.0 Copy any link…
+10.4 15.6 …paste a clean one. Trackers gone.
+16.0 21.2 Private by design. Nothing leaves your Mac.

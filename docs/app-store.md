@@ -120,6 +120,27 @@ The before/after link is cleaned by the real `URLCleaner`, and the welcome windo
 real `WelcomeView` rendered off-screen. The menu is drawn from a list in
 `Tools/Screenshots/main.swift`, so update that list when `AppDelegate.buildMenu` changes.
 
+## App preview
+
+`docs/preview/link-stripper-preview.mp4` is the app preview: 21.4 s, 1920×1080, 30 fps,
+H.264 with a silent stereo AAC track, which is what App Store Connect accepts for Mac.
+Upload it under the screenshots; pick a poster frame from the paste or menu shot.
+
+App Review requires previews to be screen captures of the app itself (Guideline 2.3.4),
+so it's recorded live rather than rendered:
+
+```bash
+Tools/Preview/record-preview.sh   # records build/preview/raw.mov (40 s, spoken cues)
+Tools/Preview/make-preview.sh     # cuts, zooms, captions and encodes it
+```
+
+The recorder builds the Release app, resets it to its first launch, opens
+`Tools/Preview/demo-article.html` (a fictional article served from localhost) in Safari
+and an empty TextEdit document, hides every other app, then records while a voice says
+what to do: click Done, click Copy link, paste into TextEdit, open the banana menu. Leave
+the welcome window's switches alone. After a new take, set the cut points in
+`Tools/Preview/edit.txt` and the caption timings in `Tools/Preview/captions.txt`.
+
 ## Planned
 
 - **1.1: tip jar.** Add two or three consumable In-App Purchase tips under a "Support Link
