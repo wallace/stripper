@@ -7,6 +7,7 @@ struct Candidate: Codable {
     let name: String
     let host: String
     let source: String
+    var review: String? = nil
     var knownSite: Bool? = nil
 }
 

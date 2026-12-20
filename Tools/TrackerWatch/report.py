@@ -35,7 +35,8 @@ def decode(body):
 
 def line(c):
     where = f'`{c["host"]}`' if c["host"] else "every site"
-    return f'- [ ] `{c["name"]}` on {where} ({c["source"]})'
+    note = f' **needs review:** {c["review"]}' if c.get("review") else ""
+    return f'- [ ] `{c["name"]}` on {where} ({c["source"]}){note}'
 
 
 def main():
